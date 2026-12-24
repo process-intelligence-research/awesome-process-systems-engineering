@@ -14,6 +14,10 @@ Process systems engineering is about modelling, optimizing, designing and operat
 - [Optimization](#optimization)
   - [Modelling Languages](#modelling-languages)
   - [Solvers](#solvers)
+    - [Linear and Mixed-Integer Linear](#linear-and-mixed-integer-linear)
+    - [Local Nonlinear](#local-nonlinear)
+    - [Convex and Heuristic Mixed-Integer Nonlinear](#convex-and-heuristic-mixed-integer-nonlinear)
+    - [Deterministic Global](#deterministic-global)
   - [Bayesian Optimization and Experimental Design](#bayesian-optimization-and-experimental-design)
 - [Design and Synthesis](#design-and-synthesis)
   - [Heat Integration](#heat-integration)
@@ -96,16 +100,27 @@ Process systems engineering is about modelling, optimizing, designing and operat
 
 ### Solvers
 
-- [Alpine.jl](https://github.com/lanl-ansi/Alpine.jl) - Global solver for non-convex MINLPs based on adaptive piecewise convexification.
-- [Bonmin](https://github.com/coin-or/Bonmin) - Solver for convex MINLPs.
+#### Linear and Mixed-Integer Linear
+
 - [Cbc](https://github.com/coin-or/Cbc) - Mixed-integer linear programming solver.
+- [HiGHS](https://github.com/ERGO-Code/HiGHS) - High-performance linear, quadratic and mixed-integer programming solver.
+
+#### Local Nonlinear
+
+- [Ipopt](https://github.com/coin-or/Ipopt) - Interior point solver for large-scale nonlinear optimization.
+
+#### Convex and Heuristic Mixed-Integer Nonlinear
+
+- [Bonmin](https://github.com/coin-or/Bonmin) - Solver for convex MINLPs.
+- [Juniper.jl](https://github.com/lanl-ansi/Juniper.jl) - Heuristic solver for mixed-integer nonlinear programs.
+
+#### Deterministic Global
+
+- [Alpine.jl](https://github.com/lanl-ansi/Alpine.jl) - Global solver for non-convex MINLPs based on adaptive piecewise convexification.
 - [Couenne](https://github.com/coin-or/Couenne) - Global solver for non-convex MINLPs.
 - [EAGO.jl](https://github.com/PSORLab/EAGO.jl) - Robust and global optimization in Julia.
-- [HiGHS](https://github.com/ERGO-Code/HiGHS) - High-performance linear, quadratic and mixed-integer programming solver.
-- [Ipopt](https://github.com/coin-or/Ipopt) - Interior point solver for large-scale nonlinear optimization.
-- [Juniper.jl](https://github.com/lanl-ansi/Juniper.jl) - Heuristic solver for mixed-integer nonlinear programs.
 - [MAiNGO](https://git.rwth-aachen.de/avt-svt/public/maingo) - McCormick-based deterministic global solver for MINLPs, with a [Python package](https://pypi.org/project/maingopy/).
-- [SCIP](https://github.com/scipopt/scip) - Mixed-integer linear and nonlinear programming solver, with a [Python interface](https://github.com/scipopt/PySCIPOpt).
+- [SCIP](https://github.com/scipopt/scip) - Global solver for mixed-integer linear and nonlinear programs, with a [Python interface](https://github.com/scipopt/PySCIPOpt).
 
 ### Bayesian Optimization and Experimental Design
 
