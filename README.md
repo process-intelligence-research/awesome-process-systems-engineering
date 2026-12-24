@@ -14,7 +14,7 @@ Process systems engineering is about modelling, optimizing, designing and operat
 - [Optimization](#optimization)
   - [Modelling Languages](#modelling-languages)
   - [Solvers](#solvers)
-    - [Linear and Mixed-Integer Linear](#linear-and-mixed-integer-linear)
+    - [Linear, Quadratic and Mixed-Integer Linear](#linear-quadratic-and-mixed-integer-linear)
     - [Local Nonlinear](#local-nonlinear)
     - [Convex and Heuristic Mixed-Integer Nonlinear](#convex-and-heuristic-mixed-integer-nonlinear)
     - [Deterministic Global](#deterministic-global)
@@ -50,7 +50,7 @@ Process systems engineering is about modelling, optimizing, designing and operat
 - [Aspen Plus](https://www.aspentech.com/products/engineering/aspen-plus) - 💲 Widely used commercial process simulator for chemicals.
 - [BioSTEAM](https://github.com/BioSTEAMDevelopmentGroup/biosteam) - Design, simulation, techno-economic analysis and life cycle assessment of biorefineries in Python.
 - [COCO](https://www.cocosimulator.org) - Free steady-state simulation environment built on the CAPE-OPEN standard.
-- [DWSIM](https://github.com/DanWBR/dwsim) - Steady-state and dynamic process simulator with a graphical interface.
+- [DWSIM](https://github.com/DanWBR/dwsim11) - Steady-state and dynamic process simulator with a graphical interface.
 - [H2Integrate](https://github.com/NREL/H2Integrate) - Design and techno-economic analysis of hybrid energy plants producing electricity, hydrogen, ammonia, steel and other products.
 - [IDAES](https://github.com/IDAES/idaes-pse) - Equation-oriented framework for the design, analysis and optimization of process systems, built on Pyomo.
 - [NeqSim](https://github.com/equinor/neqsim) - Java library for fluid properties and process simulation, with Python bindings.
@@ -68,6 +68,7 @@ Process systems engineering is about modelling, optimizing, designing and operat
 - [CoolProp](https://github.com/CoolProp/CoolProp) - Thermophysical property database with wrappers for many languages.
 - [FeOs](https://github.com/feos-org/feos) - Equations of state and classical density functional theory in Rust, with Python bindings.
 - [Reaktoro](https://github.com/Reaktoro/reaktoro) - Modelling of chemically reactive systems.
+- [RMG-Py](https://github.com/ReactionMechanismGenerator/RMG-Py) - Automatic generation of chemical reaction mechanisms, with thermodynamic and rate calculations.
 - [teqp](https://github.com/usnistgov/teqp) - Equations of state from NIST, using automatic differentiation instead of hand-written derivatives.
 - [thermo](https://github.com/CalebBell/thermo) - Chemical constants, property calculations and phase equilibria in Python.
 - [ThermoPack](https://github.com/thermotools/thermopack) - Library of equations of state and phase equilibrium calculations.
@@ -105,16 +106,18 @@ Process systems engineering is about modelling, optimizing, designing and operat
 
 ### Solvers
 
-#### Linear and Mixed-Integer Linear
+#### Linear, Quadratic and Mixed-Integer Linear
 
 - [Cbc](https://github.com/coin-or/Cbc) - Mixed-integer linear programming solver.
 - [Gurobi](https://www.gurobi.com/products) - 💲 Commercial solver for linear, quadratic and mixed-integer programs.
 - [HiGHS](https://github.com/ERGO-Code/HiGHS) - High-performance linear, quadratic and mixed-integer programming solver.
+- [OSQP](https://github.com/osqp/osqp) - Operator splitting solver for convex quadratic programs.
 
 #### Local Nonlinear
 
 - [Ipopt](https://github.com/coin-or/Ipopt) - Interior point solver for large-scale nonlinear optimization.
 - [POUNCE](https://github.com/jkitchin/pounce) - Interior point solver in pure Rust by John Kitchin, which began as a port of Ipopt, with a Pyomo interface.
+- [Uno](https://github.com/cvanaret/Uno) - C++ framework unifying methods for nonlinearly constrained optimization, such as SQP and interior point.
 
 #### Convex and Heuristic Mixed-Integer Nonlinear
 
@@ -135,6 +138,7 @@ Process systems engineering is about modelling, optimizing, designing and operat
 ### Bayesian Optimization and Experimental Design
 
 - [Ax](https://github.com/facebook/Ax) - Platform for adaptive experimentation.
+- [BayBE](https://github.com/emdgroup/baybe) - Bayesian optimization and design of experiments, for example for reaction conditions and mixtures.
 - [BoFire](https://github.com/experimental-design/bofire) - Experimental design and Bayesian optimization for real experiments.
 - [BoTorch](https://github.com/pytorch/botorch) - Bayesian optimization library built on PyTorch.
 - [ENTMOOT](https://github.com/cog-imperial/entmoot) - Bayesian optimization with tree-based surrogate models.
@@ -169,18 +173,21 @@ Process systems engineering is about modelling, optimizing, designing and operat
 - [PC-Gym](https://github.com/MaximilianB2/pc-gym) - Reinforcement learning environments for process control.
 - [Python Control](https://github.com/python-control/python-control) - Analysis and design of feedback control systems.
 - [SIPPY](https://github.com/CPCLAB-UNIPI/SIPPY) - System identification of linear dynamic models from input-output data.
+- [SysIdentPy](https://github.com/wilsonrljr/sysidentpy) - Nonlinear system identification with NARMAX models.
 
 ### Planning, Scheduling and Supply Chain
 
 - [OR-Gym](https://github.com/hubbs5/or-gym) - Reinforcement learning environments for operations research problems.
 - [OR-Tools](https://github.com/google/or-tools) - Google's suite for combinatorial optimization, including constraint programming for scheduling.
 - [PARETO](https://github.com/project-pareto/project-pareto) - Optimization framework for produced water management and beneficial reuse.
+- [PyJobShop](https://github.com/PyJobShop/PyJobShop) - Production scheduling with constraint programming in Python.
 - [STN Scheduler](https://github.com/jckantor/STN-Scheduler) - Scheduling of multipurpose batch processes with state-task networks.
 
 ### Safety
 
 - [Chama](https://github.com/sandialabs/chama) - Optimization of sensor placement for monitoring programmes.
 - [HyRAM+](https://github.com/sandialabs/hyram) - Risk assessment models for hydrogen and other alternative fuels.
+- [preHAZOP](https://github.com/TUDoAD/preHAZOP) - Automated early-stage safety assessment from DEXPI P&IDs and DWSIM simulation exports.
 
 ## Data and AI
 
@@ -189,17 +196,23 @@ Process systems engineering is about modelling, optimizing, designing and operat
 - [DeepXDE](https://github.com/lululxvi/deepxde) - Scientific machine learning and physics-informed neural networks.
 - [DiffEqFlux.jl](https://github.com/SciML/DiffEqFlux.jl) - Neural differential equations in Julia.
 - [ENFORCE](https://github.com/process-intelligence-research/ENFORCE) - 🏠 Neural networks with nonlinear constraints, enforced by adaptive-depth projection.
+- [Gurobi Machine Learning](https://github.com/Gurobi/gurobi-machinelearning) - Embedding trained machine learning models in Gurobi optimization models.
 - [KAN optimization](https://github.com/process-intelligence-research/optimization-over-KANs) - 🏠 Deterministic global optimization over trained Kolmogorov-Arnold networks.
+- [NeuralOperator](https://github.com/neuraloperator/neuraloperator) - Neural operators for learning mappings between function spaces.
 - [NeuralPDE.jl](https://github.com/SciML/NeuralPDE.jl) - Physics-informed neural network solvers for partial differential equations.
 - [NeuroMANCER](https://github.com/pnnl/neuromancer) - Differentiable programming for constrained optimization, system identification and control.
 - [OMLT](https://github.com/cog-imperial/OMLT) - Embedding neural networks and gradient-boosted trees in Pyomo models.
+- [PhysicsNeMo](https://github.com/NVIDIA/physicsnemo) - NVIDIA framework for training physics-based machine learning models.
 - [PySINDy](https://github.com/dynamicslab/pysindy) - Sparse identification of nonlinear dynamical systems.
 - [PySR](https://github.com/MilesCranmer/PySR) - Symbolic regression in Python and Julia.
 - [reluMIP](https://github.com/process-intelligence-research/ReLU_ANN_MILP) - 🏠 Embedding ReLU neural networks in mixed-integer programs.
+- [SMT](https://github.com/SMTorg/smt) - Surrogate Modeling Toolbox in Python.
 
 ### Digitalization and Process Data
 
+- [BibMon](https://github.com/petrobras/BibMon) - Process monitoring, fault detection and soft sensing in Python, from Petrobras.
 - [DEXPI Studio](https://github.com/process-intelligence-research/DEXPI-Studio) - 🏠 Desktop interface for exploring DEXPI P&ID models.
+- [DEXPI2graphML](https://github.com/TUDoAD/DEXPI2graphML) - Conversion of DEXPI P&IDs into graphs for machine learning.
 - [opcua-asyncio](https://github.com/FreeOpcUa/opcua-asyncio) - OPC UA client and server for Python.
 - [plant-formats](https://github.com/ChemE-as-Code/plant-formats) - 🏠 Shared, standards-based file formats for chemical plants written as code (alpha).
 - [pyDEXPI](https://github.com/process-intelligence-research/pyDEXPI) - 🏠 Toolkit for process flow and piping and instrumentation diagrams in the DEXPI standard.
@@ -221,8 +234,11 @@ Process systems engineering is about modelling, optimizing, designing and operat
 
 ### Generative AI and Agents
 
+- [AI-PFD-Generator](https://github.com/ScottDuncanAI/AI-PFD-Generator) - Claude skill that turns a process description into an editable process flow diagram.
 - [ChemE-as-Code](https://github.com/ChemE-as-Code/core) - 🏠 Chemical plant designs as plain files in git, edited by engineers and AI agents and checked by tools.
 - [Context is all you need](https://arxiv.org/abs/2603.12813) - Paper on multi-agent AI that generates flowsheet simulation models.
+- [PID-to-Knowledge-Graph](https://github.com/ScottDuncanAI/PID-to-Knowledge-Graph) - Claude skill that turns P&ID drawings into a process knowledge graph.
+- [Sketch2Simulation](https://github.com/OptiMaL-PSE-Lab/Sketch2Simulation) - Multi-agent pipeline that turns process sketches into Aspen HYSYS simulations (requires a HYSYS licence).
 
 ## Sustainability
 
@@ -239,6 +255,8 @@ Process systems engineering is about modelling, optimizing, designing and operat
 - [AI in (Bio)Chemical Engineering](https://github.com/process-intelligence-research/AI-in-Bio-Chemical-Engineering-Lecture-Coding) - 🏠 Python examples from the lecture.
 - [Chemical Process Control](https://github.com/jckantor/CBE30338) - Jupyter notebooks for CBE 30338 at the University of Notre Dame.
 - [Computational Practicum](https://github.com/process-intelligence-research/computational_practicum_lecture_coding) - 🏠 Python examples from the lecture.
+- [Introduction to Chemical Engineering Analysis](https://github.com/jckantor/CBE20255) - Jupyter notebooks on mass and energy balances for CBE 20255 at the University of Notre Dame.
+- [Machine Learning in Chemical Engineering](https://github.com/edgarsmdn/MLCE_book) - Hands-on course material from groups in Magdeburg and at Imperial College London.
 - [Process Dynamics and Control in Python](https://apmonitor.com/pdc/index.php/Main/CourseSyllabus) - Course at Brigham Young University, with [source code](https://github.com/APMonitor/pdc).
 - [Process Operations](https://github.com/jckantor/CBE40455) - Jupyter notebooks for CBE 40455 at the University of Notre Dame.
 
@@ -263,6 +281,7 @@ Process systems engineering is about modelling, optimizing, designing and operat
 - [Process Atlas](https://github.com/ChemE-as-Code/process-library) - 🏠 Library of AI-generated, concept-stage process designs with life cycle inventories. Not independently reviewed.
 - [Pyomo MINLP Benchmarking](https://github.com/grossmann-group/pyomo-MINLP-benchmarking) - MINLPLib problems converted to Pyomo, with benchmark scripts.
 - [Tennessee Eastman Challenge Archive](https://github.com/camaramm/tennessee-eastman-challenge) - Archive of the classic plant-wide control and fault detection problem.
+- [Tennessee Eastman Simulation Codes](https://github.com/camaramm/tennessee-eastman-profBraatz) - Fortran codes for open-loop and closed-loop simulation, from the Braatz group.
 
 ### Community
 
