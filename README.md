@@ -30,6 +30,8 @@ Process systems engineering is about modelling, optimizing, designing and operat
 - [Data and AI](#data-and-ai)
   - [Hybrid Modelling and Surrogates](#hybrid-modelling-and-surrogates)
   - [Digitalization and Process Data](#digitalization-and-process-data)
+  - [Standards and Interoperability](#standards-and-interoperability)
+  - [Knowledge Graphs and Ontologies](#knowledge-graphs-and-ontologies)
   - [Generative AI and Agents](#generative-ai-and-agents)
 - [Sustainability](#sustainability)
 - [Education](#education)
@@ -47,10 +49,13 @@ Process systems engineering is about modelling, optimizing, designing and operat
 
 - [Aspen Plus](https://www.aspentech.com/products/engineering/aspen-plus) - 💲 Widely used commercial process simulator for chemicals.
 - [BioSTEAM](https://github.com/BioSTEAMDevelopmentGroup/biosteam) - Design, simulation, techno-economic analysis and life cycle assessment of biorefineries in Python.
+- [COCO](https://www.cocosimulator.org) - Free steady-state simulation environment built on the CAPE-OPEN standard.
 - [DWSIM](https://github.com/DanWBR/dwsim) - Steady-state and dynamic process simulator with a graphical interface.
+- [H2Integrate](https://github.com/NREL/H2Integrate) - Design and techno-economic analysis of hybrid energy plants producing electricity, hydrogen, ammonia, steel and other products.
 - [IDAES](https://github.com/IDAES/idaes-pse) - Equation-oriented framework for the design, analysis and optimization of process systems, built on Pyomo.
 - [NeqSim](https://github.com/equinor/neqsim) - Java library for fluid properties and process simulation, with Python bindings.
 - [OMChemSim](https://github.com/FOSSEE/OMChemSim) - Modelica library of chemical process models for steady-state flowsheets.
+- [PrOMMiS](https://github.com/PrOMMiS/prommis) - Process optimization and modelling for minerals sustainability.
 - [QSDsan](https://github.com/QSD-Group/QSDsan) - Quantitative sustainable design of sanitation and resource recovery systems.
 - [TESPy](https://github.com/oemof/tespy) - Simulation of thermal engineering plants such as power plants and heat pumps.
 - [WaterTAP](https://github.com/watertap-org/watertap) - Water treatment models and flowsheets, developed within the National Alliance for Water Innovation.
@@ -103,6 +108,7 @@ Process systems engineering is about modelling, optimizing, designing and operat
 #### Linear and Mixed-Integer Linear
 
 - [Cbc](https://github.com/coin-or/Cbc) - Mixed-integer linear programming solver.
+- [Gurobi](https://www.gurobi.com/products) - 💲 Commercial solver for linear, quadratic and mixed-integer programs.
 - [HiGHS](https://github.com/ERGO-Code/HiGHS) - High-performance linear, quadratic and mixed-integer programming solver.
 
 #### Local Nonlinear
@@ -114,10 +120,12 @@ Process systems engineering is about modelling, optimizing, designing and operat
 
 - [Bonmin](https://github.com/coin-or/Bonmin) - Solver for convex MINLPs.
 - [Juniper.jl](https://github.com/lanl-ansi/Juniper.jl) - Heuristic solver for mixed-integer nonlinear programs.
+- [SHOT](https://github.com/coin-or/SHOT) - Supporting hyperplane solver, global for convex MINLPs and mainly heuristic for non-convex ones.
 
 #### Deterministic Global
 
 - [Alpine.jl](https://github.com/lanl-ansi/Alpine.jl) - Global solver for non-convex MINLPs based on adaptive piecewise convexification.
+- [BARON](https://minlp.com/baron-solver) - 💲 Commercial global solver for nonlinear and mixed-integer nonlinear programs.
 - [Couenne](https://github.com/coin-or/Couenne) - Global solver for non-convex MINLPs.
 - [discopt](https://github.com/jkitchin/discopt) - MINLP solver by John Kitchin, using spatial branch and bound on a Rust core with a Python interface (alpha).
 - [EAGO.jl](https://github.com/PSORLab/EAGO.jl) - Robust and global optimization in Julia.
@@ -166,6 +174,7 @@ Process systems engineering is about modelling, optimizing, designing and operat
 
 - [OR-Gym](https://github.com/hubbs5/or-gym) - Reinforcement learning environments for operations research problems.
 - [OR-Tools](https://github.com/google/or-tools) - Google's suite for combinatorial optimization, including constraint programming for scheduling.
+- [PARETO](https://github.com/project-pareto/project-pareto) - Optimization framework for produced water management and beneficial reuse.
 - [STN Scheduler](https://github.com/jckantor/STN-Scheduler) - Scheduling of multipurpose batch processes with state-task networks.
 
 ### Safety
@@ -195,6 +204,20 @@ Process systems engineering is about modelling, optimizing, designing and operat
 - [plant-formats](https://github.com/ChemE-as-Code/plant-formats) - 🏠 Shared, standards-based file formats for chemical plants written as code (alpha).
 - [pyDEXPI](https://github.com/process-intelligence-research/pyDEXPI) - 🏠 Toolkit for process flow and piping and instrumentation diagrams in the DEXPI standard.
 - [SFILES 2.0](https://github.com/process-intelligence-research/SFILES2) - 🏠 Text-based representation of process flow diagrams and P&IDs.
+
+### Standards and Interoperability
+
+- [CAPE-OPEN](https://www.colan.org) - Interface standards for connecting process simulation software, maintained by CO-LaN.
+- [CFIHOS](https://www.iogp.org/blog/standards/new-initiative-will-ease-information-handover/) - Standard for information handover in capital facility projects, hosted by IOGP.
+- [DEXPI](https://dexpi.org) - Data exchange standard for the process industry, focused on piping and instrumentation diagrams.
+- [FMI](https://github.com/modelica/fmi-standard) - Functional Mock-up Interface, a free standard for exchanging dynamic models between tools.
+- [MTP](https://vdi.de/en/home/vdi-standards/details/vdivdenamur-2658-blatt-1-automation-engineering-of-modular-systems-in-the-process-industry-general-concept-and-interfaces) - Module Type Package for the automation of modular plants, defined in VDI/VDE/NAMUR 2658.
+- [OPC UA](https://opcfoundation.org/developer-tools/specifications-unified-architecture) - Communication standard for industrial data, with a [companion specification for DEXPI](https://opcfoundation.org/markets-collaboration/dexpi/).
+
+### Knowledge Graphs and Ontologies
+
+- [OntoCAPE](https://www.springer.com/us/book/9783642046544) - Book on the ontology for computer-aided process engineering.
+- [The World Avatar](https://github.com/TheWorldAvatar/stack) - Knowledge-graph-based digital twin project, started at the University of Cambridge.
 
 ### Generative AI and Agents
 
@@ -235,6 +258,7 @@ Process systems engineering is about modelling, optimizing, designing and operat
 ### Datasets and Benchmarks
 
 - [New TEP Datasets](https://github.com/anasouzac/new_tep_datasets) - Continuous Tennessee Eastman simulations with randomly chosen faults.
+- [Open Reaction Database](https://github.com/open-reaction-database/ord-data) - Open data on chemical reactions, with a [structured schema](https://github.com/open-reaction-database/ord-schema).
 - [PID2Graph](https://zenodo.org/records/14803338) - Benchmark dataset for P&ID digitization with graph-level ground truth, from [this paper](https://arxiv.org/abs/2411.13929).
 - [Process Atlas](https://github.com/ChemE-as-Code/process-library) - 🏠 Library of AI-generated, concept-stage process designs with life cycle inventories. Not independently reviewed.
 - [Pyomo MINLP Benchmarking](https://github.com/grossmann-group/pyomo-MINLP-benchmarking) - MINLPLib problems converted to Pyomo, with benchmark scripts.
