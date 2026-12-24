@@ -118,6 +118,7 @@ Process systems engineering is about modelling, optimizing, designing and operat
 
 - [Alpine.jl](https://github.com/lanl-ansi/Alpine.jl) - Global solver for non-convex MINLPs based on adaptive piecewise convexification.
 - [Couenne](https://github.com/coin-or/Couenne) - Global solver for non-convex MINLPs.
+- [discopt](https://github.com/jkitchin/discopt) - MINLP solver by John Kitchin, using spatial branch and bound on a Rust core with a Python interface (alpha).
 - [EAGO.jl](https://github.com/PSORLab/EAGO.jl) - Robust and global optimization in Julia.
 - [MAiNGO](https://git.rwth-aachen.de/avt-svt/public/maingo) - McCormick-based deterministic global solver for MINLPs, with a [Python package](https://pypi.org/project/maingopy/).
 - [SCIP](https://github.com/scipopt/scip) - Global solver for mixed-integer linear and nonlinear programs, with a [Python interface](https://github.com/scipopt/PySCIPOpt).
