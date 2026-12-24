@@ -205,7 +205,6 @@ Process systems engineering is about modelling, optimizing, designing and operat
 
 - [Activity Browser](https://github.com/LCA-ActivityBrowser/activity-browser) - Graphical interface for life cycle assessment with Brightway.
 - [Brightway](https://github.com/brightway-lca/brightway25) - Life cycle assessment framework in Python.
-- [LCA GNNs](https://github.com/process-intelligence-research/LCA_GNNs) - 🏠 Predicting environmental impacts of molecules with graph neural networks.
 - [openLCA](https://github.com/GreenDelta/olca-app) - Open-source life cycle assessment desktop application.
 - [premise](https://github.com/polca/premise) - Prospective life cycle assessment, coupling ecoinvent with integrated assessment models.
 - [PULPO](https://github.com/flechtenberg/pulpo) - Life cycle optimization based on life cycle inventories.
