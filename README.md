@@ -1,2 +1,242 @@
-# awesome-process-systems-engineering
-A curated list of awesome process systems engineering (PSE) software, tools and resources
+# Awesome Process Systems Engineering [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+
+> A curated list of awesome process systems engineering (PSE) software, tools and resources.
+
+Process systems engineering is about modelling, optimizing, designing and operating chemical processes as systems. This list favours open-source tools. Commercial software is marked with 💲. Projects by the [Process Intelligence Research](https://www.pi-research.org/) group, which maintains this list, are marked with 🏠.
+
+## Contents
+
+- [Modelling and Simulation](#modelling-and-simulation)
+  - [Flowsheeting](#flowsheeting)
+  - [Thermodynamics and Properties](#thermodynamics-and-properties)
+  - [Dynamic and Equation-Based Modelling](#dynamic-and-equation-based-modelling)
+  - [Unit Operations](#unit-operations)
+- [Optimization](#optimization)
+  - [Modelling Languages](#modelling-languages)
+  - [Solvers](#solvers)
+  - [Bayesian Optimization and Experimental Design](#bayesian-optimization-and-experimental-design)
+- [Design and Synthesis](#design-and-synthesis)
+  - [Heat Integration](#heat-integration)
+  - [Superstructure Optimization](#superstructure-optimization)
+  - [Reinforcement Learning for Synthesis](#reinforcement-learning-for-synthesis)
+- [Operations](#operations)
+  - [Control and Estimation](#control-and-estimation)
+  - [Planning, Scheduling and Supply Chain](#planning-scheduling-and-supply-chain)
+  - [Safety](#safety)
+- [Data and AI](#data-and-ai)
+  - [Hybrid Modelling and Surrogates](#hybrid-modelling-and-surrogates)
+  - [Digitalization and Process Data](#digitalization-and-process-data)
+  - [Generative AI and Agents](#generative-ai-and-agents)
+- [Sustainability](#sustainability)
+- [Education](#education)
+  - [Courses](#courses)
+  - [Books and Tutorials](#books-and-tutorials)
+  - [Teaching Labs](#teaching-labs)
+- [Resources](#resources)
+  - [Datasets and Benchmarks](#datasets-and-benchmarks)
+  - [Community](#community)
+  - [Related Lists](#related-lists)
+
+## Modelling and Simulation
+
+### Flowsheeting
+
+- [Aspen Plus](https://www.aspentech.com/products/engineering/aspen-plus) - 💲 Widely used commercial process simulator for chemicals.
+- [BioSTEAM](https://github.com/BioSTEAMDevelopmentGroup/biosteam) - Design, simulation, techno-economic analysis and life cycle assessment of biorefineries in Python.
+- [DWSIM](https://github.com/DanWBR/dwsim) - Steady-state and dynamic process simulator with a graphical interface.
+- [IDAES](https://github.com/IDAES/idaes-pse) - Equation-oriented framework for the design, analysis and optimization of process systems, built on Pyomo.
+- [NeqSim](https://github.com/equinor/neqsim) - Java library for fluid properties and process simulation, with Python bindings.
+- [OMChemSim](https://github.com/FOSSEE/OMChemSim) - Modelica library of chemical process models for steady-state flowsheets.
+- [QSDsan](https://github.com/QSD-Group/QSDsan) - Quantitative sustainable design of sanitation and resource recovery systems.
+- [TESPy](https://github.com/oemof/tespy) - Simulation of thermal engineering plants such as power plants and heat pumps.
+- [WaterTAP](https://github.com/watertap-org/watertap) - Water treatment models and flowsheets, developed within the National Alliance for Water Innovation.
+
+### Thermodynamics and Properties
+
+- [Cantera](https://github.com/Cantera/cantera) - Chemical kinetics, thermodynamics and transport processes.
+- [chemicals](https://github.com/CalebBell/chemicals) - Compilation of pure component chemical data and property correlations.
+- [Clapeyron.jl](https://github.com/ClapeyronThermo/Clapeyron.jl) - Large library of thermodynamic models in Julia, and a framework for implementing your own.
+- [CoolProp](https://github.com/CoolProp/CoolProp) - Thermophysical property database with wrappers for many languages.
+- [FeOs](https://github.com/feos-org/feos) - Equations of state and classical density functional theory in Rust, with Python bindings.
+- [Reaktoro](https://github.com/Reaktoro/reaktoro) - Modelling of chemically reactive systems.
+- [teqp](https://github.com/usnistgov/teqp) - Equations of state from NIST, using automatic differentiation instead of hand-written derivatives.
+- [thermo](https://github.com/CalebBell/thermo) - Chemical constants, property calculations and phase equilibria in Python.
+- [ThermoPack](https://github.com/thermotools/thermopack) - Library of equations of state and phase equilibrium calculations.
+- [ugropy](https://github.com/ipqa-research/ugropy) - Identification of functional groups for group contribution models such as UNIFAC.
+
+### Dynamic and Equation-Based Modelling
+
+- [DifferentialEquations.jl](https://github.com/SciML/DifferentialEquations.jl) - Suite of differential equation solvers in Julia.
+- [gPROMS](https://www.siemens.com/en-gb/products/gproms/) - 💲 Commercial equation-oriented platform for advanced process modelling.
+- [Modelica Standard Library](https://github.com/modelica/ModelicaStandardLibrary) - Free multi-domain component library, including thermal, fluid and control systems.
+- [ModelingToolkit.jl](https://github.com/SciML/ModelingToolkit.jl) - Symbolic-numeric modelling framework in Julia.
+- [OpenModelica](https://github.com/OpenModelica/OpenModelica) - Open-source Modelica modelling and simulation environment.
+- [PyFMI](https://github.com/modelon-community/PyFMI) - Loading and simulating Functional Mock-up Units (FMUs) from Python.
+
+### Unit Operations
+
+- [CADET](https://github.com/cadet/CADET-Core) - Simulation of chromatography and other biochemical processes.
+- [CADET-Process](https://github.com/fau-advanced-separations/CADET-Process) - Python interface for modelling and optimizing processes with CADET.
+- [fluids](https://github.com/CalebBell/fluids) - Fluid dynamics for engineers, covering piping, fittings, pumps, tanks and compressible flow.
+- [ht](https://github.com/CalebBell/ht) - Heat transfer correlations and calculations.
+
+## Optimization
+
+### Modelling Languages
+
+- [CasADi](https://github.com/casadi/casadi) - Symbolic framework for nonlinear optimization and optimal control.
+- [CVXPY](https://github.com/cvxpy/cvxpy) - Modelling language for convex optimization in Python.
+- [DisjunctiveProgramming.jl](https://github.com/hdavid16/DisjunctiveProgramming.jl) - Generalized disjunctive programming extension to JuMP.
+- [GAMSPy](https://github.com/GAMS-dev/gamspy) - 💲 Python interface to the GAMS modelling system.
+- [GEKKO](https://github.com/BYU-PRISM/GEKKO) - Optimization and machine learning for time series and differential-algebraic systems.
+- [InfiniteOpt.jl](https://github.com/infiniteopt/InfiniteOpt.jl) - JuMP extension for infinite-dimensional problems such as dynamic and stochastic optimization.
+- [JuMP](https://github.com/jump-dev/JuMP.jl) - Mathematical optimization modelling language embedded in Julia.
+- [Plasmo.jl](https://github.com/plasmo-dev/Plasmo.jl) - Graph-based modelling of structured optimization problems in Julia.
+- [Pyomo](https://github.com/Pyomo/pyomo) - Optimization modelling in Python, including disjunctive and dynamic extensions.
+
+### Solvers
+
+- [Alpine.jl](https://github.com/lanl-ansi/Alpine.jl) - Global solver for non-convex MINLPs based on adaptive piecewise convexification.
+- [Bonmin](https://github.com/coin-or/Bonmin) - Solver for convex MINLPs.
+- [Cbc](https://github.com/coin-or/Cbc) - Mixed-integer linear programming solver.
+- [Couenne](https://github.com/coin-or/Couenne) - Global solver for non-convex MINLPs.
+- [EAGO.jl](https://github.com/PSORLab/EAGO.jl) - Robust and global optimization in Julia.
+- [HiGHS](https://github.com/ERGO-Code/HiGHS) - High-performance linear, quadratic and mixed-integer programming solver.
+- [Ipopt](https://github.com/coin-or/Ipopt) - Interior point solver for large-scale nonlinear optimization.
+- [Juniper.jl](https://github.com/lanl-ansi/Juniper.jl) - Heuristic solver for mixed-integer nonlinear programs.
+- [MAiNGO](https://git.rwth-aachen.de/avt-svt/public/maingo) - McCormick-based deterministic global solver for MINLPs, with a [Python package](https://pypi.org/project/maingopy/).
+- [SCIP](https://github.com/scipopt/scip) - Mixed-integer linear and nonlinear programming solver, with a [Python interface](https://github.com/scipopt/PySCIPOpt).
+
+### Bayesian Optimization and Experimental Design
+
+- [Ax](https://github.com/facebook/Ax) - Platform for adaptive experimentation.
+- [BoFire](https://github.com/experimental-design/bofire) - Experimental design and Bayesian optimization for real experiments.
+- [BoTorch](https://github.com/pytorch/botorch) - Bayesian optimization library built on PyTorch.
+- [ENTMOOT](https://github.com/cog-imperial/entmoot) - Bayesian optimization with tree-based surrogate models.
+- [Summit](https://github.com/sustainable-processes/summit) - Machine learning tools for optimizing chemical reactions.
+
+## Design and Synthesis
+
+### Heat Integration
+
+- [hensmith](https://github.com/BioSTEAMDevelopmentGroup/hensmith) - Automated heat exchanger network synthesis, from the BioSTEAM developers.
+- [OpenPinch](https://github.com/waikato-ahuora-smart-energy-systems/OpenPinch) - Pinch analysis and total site integration toolkit.
+
+### Superstructure Optimization
+
+- [FOQUS](https://github.com/CCSI-Toolset/foqus) - Optimization, uncertainty quantification and surrogate modelling around process simulations.
+- [GDPlib](https://github.com/SECQUOIA/gdplib) - Library of generalized disjunctive programming models for examples and benchmarking.
+
+### Reinforcement Learning for Synthesis
+
+- [Distillation Gym](https://github.com/lollcat/DistillationTrain-Gym) - Designing distillation trains with reinforcement learning and the COCO simulator.
+- [DRL4ProcSyn](https://github.com/grimmlab/drl4procsyn) - AlphaZero-style flowsheet synthesis for separating azeotropic mixtures.
+- [RL-Process-Design](https://github.com/lollcat/RL-Process-Design) - Early thesis project on reinforcement learning for process synthesis.
+
+## Operations
+
+### Control and Estimation
+
+- [acados](https://github.com/acados/acados) - Fast embedded solvers for nonlinear optimal control.
+- [do-mpc](https://github.com/do-mpc/do-mpc) - Robust model predictive control and moving horizon estimation in Python.
+- [HILO-MPC](https://github.com/HILO-MPC/HILO-MPC) - Machine-learning-supported optimal control and estimation.
+- [ModelPredictiveControl.jl](https://github.com/JuliaControl/ModelPredictiveControl.jl) - Model predictive control and moving horizon estimation in Julia.
+- [PC-Gym](https://github.com/MaximilianB2/pc-gym) - Reinforcement learning environments for process control.
+- [Python Control](https://github.com/python-control/python-control) - Analysis and design of feedback control systems.
+- [SIPPY](https://github.com/CPCLAB-UNIPI/SIPPY) - System identification of linear dynamic models from input-output data.
+
+### Planning, Scheduling and Supply Chain
+
+- [OR-Gym](https://github.com/hubbs5/or-gym) - Reinforcement learning environments for operations research problems.
+- [OR-Tools](https://github.com/google/or-tools) - Google's suite for combinatorial optimization, including constraint programming for scheduling.
+- [STN Scheduler](https://github.com/jckantor/STN-Scheduler) - Scheduling of multipurpose batch processes with state-task networks.
+
+### Safety
+
+- [Chama](https://github.com/sandialabs/chama) - Optimization of sensor placement for monitoring programmes.
+- [HyRAM+](https://github.com/sandialabs/hyram) - Risk assessment models for hydrogen and other alternative fuels.
+
+## Data and AI
+
+### Hybrid Modelling and Surrogates
+
+- [DeepXDE](https://github.com/lululxvi/deepxde) - Scientific machine learning and physics-informed neural networks.
+- [DiffEqFlux.jl](https://github.com/SciML/DiffEqFlux.jl) - Neural differential equations in Julia.
+- [ENFORCE](https://github.com/process-intelligence-research/ENFORCE) - 🏠 Neural networks with nonlinear constraints, enforced by adaptive-depth projection.
+- [KAN optimization](https://github.com/process-intelligence-research/optimization-over-KANs) - 🏠 Deterministic global optimization over trained Kolmogorov-Arnold networks.
+- [NeuralPDE.jl](https://github.com/SciML/NeuralPDE.jl) - Physics-informed neural network solvers for partial differential equations.
+- [NeuroMANCER](https://github.com/pnnl/neuromancer) - Differentiable programming for constrained optimization, system identification and control.
+- [OMLT](https://github.com/cog-imperial/OMLT) - Embedding neural networks and gradient-boosted trees in Pyomo models.
+- [PySINDy](https://github.com/dynamicslab/pysindy) - Sparse identification of nonlinear dynamical systems.
+- [PySR](https://github.com/MilesCranmer/PySR) - Symbolic regression in Python and Julia.
+- [reluMIP](https://github.com/process-intelligence-research/ReLU_ANN_MILP) - 🏠 Embedding ReLU neural networks in mixed-integer programs.
+
+### Digitalization and Process Data
+
+- [ChemEngKG](https://github.com/process-intelligence-research/ChemEngKG_kgtool) - 🏠 Python access to the Chemical Engineering Knowledge Graph.
+- [DEXPI Studio](https://github.com/process-intelligence-research/DEXPI-Studio) - 🏠 Desktop interface for exploring DEXPI P&ID models.
+- [opcua-asyncio](https://github.com/FreeOpcUa/opcua-asyncio) - OPC UA client and server for Python.
+- [plant-formats](https://github.com/ChemE-as-Code/plant-formats) - 🏠 Shared, standards-based file formats for chemical plants written as code (alpha).
+- [pyDEXPI](https://github.com/process-intelligence-research/pyDEXPI) - 🏠 Toolkit for process flow and piping and instrumentation diagrams in the DEXPI standard.
+- [SFILES 2.0](https://github.com/process-intelligence-research/SFILES2) - 🏠 Text-based representation of process flow diagrams and P&IDs.
+
+### Generative AI and Agents
+
+- [ChemE-as-Code](https://github.com/ChemE-as-Code/core) - 🏠 Chemical plant designs as plain files in git, edited by engineers and AI agents and checked by tools.
+- [Context is all you need](https://arxiv.org/abs/2603.12813) - Paper on multi-agent AI that generates flowsheet simulation models.
+
+## Sustainability
+
+- [Activity Browser](https://github.com/LCA-ActivityBrowser/activity-browser) - Graphical interface for life cycle assessment with Brightway.
+- [Brightway](https://github.com/brightway-lca/brightway25) - Life cycle assessment framework in Python.
+- [LCA GNNs](https://github.com/process-intelligence-research/LCA_GNNs) - 🏠 Predicting environmental impacts of molecules with graph neural networks.
+- [openLCA](https://github.com/GreenDelta/olca-app) - Open-source life cycle assessment desktop application.
+- [premise](https://github.com/polca/premise) - Prospective life cycle assessment, coupling ecoinvent with integrated assessment models.
+- [PULPO](https://github.com/flechtenberg/pulpo) - Life cycle optimization based on life cycle inventories.
+
+## Education
+
+### Courses
+
+- [AI in (Bio)Chemical Engineering](https://github.com/process-intelligence-research/AI-in-Bio-Chemical-Engineering-Lecture-Coding) - 🏠 Python examples from the lecture.
+- [Chemical Process Control](https://github.com/jckantor/CBE30338) - Jupyter notebooks for CBE 30338 at the University of Notre Dame.
+- [Computational Practicum](https://github.com/process-intelligence-research/computational_practicum_lecture_coding) - 🏠 Python examples from the lecture.
+- [Process Dynamics and Control in Python](https://apmonitor.com/pdc/index.php/Main/CourseSyllabus) - Course at Brigham Young University, with [source code](https://github.com/APMonitor/pdc).
+- [Process Operations](https://github.com/jckantor/CBE40455) - Jupyter notebooks for CBE 40455 at the University of Notre Dame.
+
+### Books and Tutorials
+
+- [Hands-On Mathematical Optimization with Python](https://github.com/mobook/MO-book) - Companion notebooks to the book.
+- [ND Pyomo Cookbook](https://github.com/jckantor/ND-Pyomo-Cookbook) - Notebooks on solving modelling and optimization problems with Pyomo.
+- [Pyomo Tutorials](https://github.com/Pyomo/pyomo-tutorials) - Up-to-date tutorials from the Pyomo developers.
+
+### Teaching Labs
+
+- [CAChemE Learn](https://github.com/CAChemE/learn) - Interactive notebooks with simulations for chemical and process engineering courses.
+- [TCLab](https://github.com/jckantor/TCLab) - Python interface to the Arduino-based Temperature Control Lab.
+
+## Resources
+
+### Datasets and Benchmarks
+
+- [New TEP Datasets](https://github.com/anasouzac/new_tep_datasets) - Continuous Tennessee Eastman simulations with randomly chosen faults.
+- [PID2Graph](https://zenodo.org/records/14803338) - Benchmark dataset for P&ID digitization with graph-level ground truth, from [this paper](https://arxiv.org/abs/2411.13929).
+- [Process Atlas](https://github.com/ChemE-as-Code/process-library) - 🏠 Library of AI-generated, concept-stage process designs with life cycle inventories. Not independently reviewed.
+- [Pyomo MINLP Benchmarking](https://github.com/grossmann-group/pyomo-MINLP-benchmarking) - MINLPLib problems converted to Pyomo, with benchmark scripts.
+- [Tennessee Eastman Challenge Archive](https://github.com/camaramm/tennessee-eastman-challenge) - Archive of the classic plant-wide control and fault detection problem.
+
+### Community
+
+- [CACHE](https://cache.org/) - Non-profit supporting computing in chemical engineering education.
+- [PSE Community](https://psecommunity.org) - Conferences, jobs, teaching material and LAPSE, the open archive for process systems engineering.
+
+### Related Lists
+
+- [Awesome Chemical Engineering Education](https://github.com/kevingreenman/awesome-chemical-engineering-education) - Online chemical engineering education resources.
+- [Awesome Cheminformatics](https://github.com/hsiaoyi0504/awesome-cheminformatics) - Cheminformatics software and resources.
+- [Awesome Optimization](https://github.com/ebrahimpichka/awesome-optimization) - Courses and educational resources for mathematical optimization.
+- [Awesome Python Chemistry](https://github.com/lmmentel/awesome-python-chemistry) - Python packages related to chemistry.
+
+## Contributing
+
+Contributions are welcome. Please read the [contribution guidelines](CONTRIBUTING.md) first.
