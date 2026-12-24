@@ -173,7 +173,6 @@ Process systems engineering is about modelling, optimizing, designing and operat
 
 ### Digitalization and Process Data
 
-- [ChemEngKG](https://github.com/process-intelligence-research/ChemEngKG_kgtool) - 🏠 Python access to the Chemical Engineering Knowledge Graph.
 - [DEXPI Studio](https://github.com/process-intelligence-research/DEXPI-Studio) - 🏠 Desktop interface for exploring DEXPI P&ID models.
 - [opcua-asyncio](https://github.com/FreeOpcUa/opcua-asyncio) - OPC UA client and server for Python.
 - [plant-formats](https://github.com/ChemE-as-Code/plant-formats) - 🏠 Shared, standards-based file formats for chemical plants written as code (alpha).
