@@ -108,6 +108,7 @@ Process systems engineering is about modelling, optimizing, designing and operat
 #### Local Nonlinear
 
 - [Ipopt](https://github.com/coin-or/Ipopt) - Interior point solver for large-scale nonlinear optimization.
+- [POUNCE](https://github.com/jkitchin/pounce) - Interior point solver in pure Rust by John Kitchin, which began as a port of Ipopt, with a Pyomo interface.
 
 #### Convex and Heuristic Mixed-Integer Nonlinear
 
