@@ -14,6 +14,10 @@ Process systems engineering is about modelling, optimizing, designing and operat
 - [Optimization](#optimization)
   - [Modelling Languages](#modelling-languages)
   - [Solvers](#solvers)
+    - [Linear and Mixed-Integer Linear](#linear-and-mixed-integer-linear)
+    - [Local Nonlinear](#local-nonlinear)
+    - [Convex and Heuristic Mixed-Integer Nonlinear](#convex-and-heuristic-mixed-integer-nonlinear)
+    - [Deterministic Global](#deterministic-global)
   - [Bayesian Optimization and Experimental Design](#bayesian-optimization-and-experimental-design)
 - [Design and Synthesis](#design-and-synthesis)
   - [Heat Integration](#heat-integration)
@@ -96,16 +100,29 @@ Process systems engineering is about modelling, optimizing, designing and operat
 
 ### Solvers
 
-- [Alpine.jl](https://github.com/lanl-ansi/Alpine.jl) - Global solver for non-convex MINLPs based on adaptive piecewise convexification.
-- [Bonmin](https://github.com/coin-or/Bonmin) - Solver for convex MINLPs.
+#### Linear and Mixed-Integer Linear
+
 - [Cbc](https://github.com/coin-or/Cbc) - Mixed-integer linear programming solver.
-- [Couenne](https://github.com/coin-or/Couenne) - Global solver for non-convex MINLPs.
-- [EAGO.jl](https://github.com/PSORLab/EAGO.jl) - Robust and global optimization in Julia.
 - [HiGHS](https://github.com/ERGO-Code/HiGHS) - High-performance linear, quadratic and mixed-integer programming solver.
+
+#### Local Nonlinear
+
 - [Ipopt](https://github.com/coin-or/Ipopt) - Interior point solver for large-scale nonlinear optimization.
+- [POUNCE](https://github.com/jkitchin/pounce) - Interior point solver in pure Rust by John Kitchin, which began as a port of Ipopt, with a Pyomo interface.
+
+#### Convex and Heuristic Mixed-Integer Nonlinear
+
+- [Bonmin](https://github.com/coin-or/Bonmin) - Solver for convex MINLPs.
 - [Juniper.jl](https://github.com/lanl-ansi/Juniper.jl) - Heuristic solver for mixed-integer nonlinear programs.
+
+#### Deterministic Global
+
+- [Alpine.jl](https://github.com/lanl-ansi/Alpine.jl) - Global solver for non-convex MINLPs based on adaptive piecewise convexification.
+- [Couenne](https://github.com/coin-or/Couenne) - Global solver for non-convex MINLPs.
+- [discopt](https://github.com/jkitchin/discopt) - MINLP solver by John Kitchin, using spatial branch and bound on a Rust core with a Python interface (alpha).
+- [EAGO.jl](https://github.com/PSORLab/EAGO.jl) - Robust and global optimization in Julia.
 - [MAiNGO](https://git.rwth-aachen.de/avt-svt/public/maingo) - McCormick-based deterministic global solver for MINLPs, with a [Python package](https://pypi.org/project/maingopy/).
-- [SCIP](https://github.com/scipopt/scip) - Mixed-integer linear and nonlinear programming solver, with a [Python interface](https://github.com/scipopt/PySCIPOpt).
+- [SCIP](https://github.com/scipopt/scip) - Global solver for mixed-integer linear and nonlinear programs, with a [Python interface](https://github.com/scipopt/PySCIPOpt).
 
 ### Bayesian Optimization and Experimental Design
 
@@ -173,7 +190,6 @@ Process systems engineering is about modelling, optimizing, designing and operat
 
 ### Digitalization and Process Data
 
-- [ChemEngKG](https://github.com/process-intelligence-research/ChemEngKG_kgtool) - 🏠 Python access to the Chemical Engineering Knowledge Graph.
 - [DEXPI Studio](https://github.com/process-intelligence-research/DEXPI-Studio) - 🏠 Desktop interface for exploring DEXPI P&ID models.
 - [opcua-asyncio](https://github.com/FreeOpcUa/opcua-asyncio) - OPC UA client and server for Python.
 - [plant-formats](https://github.com/ChemE-as-Code/plant-formats) - 🏠 Shared, standards-based file formats for chemical plants written as code (alpha).
@@ -189,7 +205,6 @@ Process systems engineering is about modelling, optimizing, designing and operat
 
 - [Activity Browser](https://github.com/LCA-ActivityBrowser/activity-browser) - Graphical interface for life cycle assessment with Brightway.
 - [Brightway](https://github.com/brightway-lca/brightway25) - Life cycle assessment framework in Python.
-- [LCA GNNs](https://github.com/process-intelligence-research/LCA_GNNs) - 🏠 Predicting environmental impacts of molecules with graph neural networks.
 - [openLCA](https://github.com/GreenDelta/olca-app) - Open-source life cycle assessment desktop application.
 - [premise](https://github.com/polca/premise) - Prospective life cycle assessment, coupling ecoinvent with integrated assessment models.
 - [PULPO](https://github.com/flechtenberg/pulpo) - Life cycle optimization based on life cycle inventories.
