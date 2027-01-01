@@ -44,6 +44,8 @@ Process systems engineering is about modelling, optimizing, designing and operat
   - [Conferences](#conferences)
   - [Journals](#journals)
   - [Research Groups](#research-groups)
+  - [Awards and Competitions](#awards-and-competitions)
+  - [Schools and Seminars](#schools-and-seminars)
   - [Related Lists](#related-lists)
 
 ## Modelling and Simulation
@@ -278,13 +280,7 @@ Process systems engineering is about modelling, optimizing, designing and operat
 
 ### Datasets and Benchmarks
 
-- [New TEP Datasets](https://github.com/anasouzac/new_tep_datasets) - Continuous Tennessee Eastman simulations with randomly chosen faults.
-- [Open Reaction Database](https://github.com/open-reaction-database/ord-data) - Open data on chemical reactions, with a [structured schema](https://github.com/open-reaction-database/ord-schema).
-- [PID2Graph](https://zenodo.org/records/14803338) - Benchmark dataset for P&ID digitization with graph-level ground truth, from [this paper](https://arxiv.org/abs/2411.13929).
-- [Process Atlas](https://github.com/ChemE-as-Code/process-library) - 🏠 Library of AI-generated, concept-stage process designs with life cycle inventories. Not independently reviewed.
-- [Pyomo MINLP Benchmarking](https://github.com/grossmann-group/pyomo-MINLP-benchmarking) - MINLPLib problems converted to Pyomo, with benchmark scripts.
-- [Tennessee Eastman Challenge Archive](https://github.com/camaramm/tennessee-eastman-challenge) - Archive of the classic plant-wide control and fault detection problem.
-- [Tennessee Eastman Simulation Codes](https://github.com/camaramm/tennessee-eastman-profBraatz) - Fortran codes for open-loop and closed-loop simulation, from the Braatz group.
+- [Datasets and Benchmarks](DATASETS.md) - Open process data, flowsheets, property data and test problems for optimization, control and AI, with format and licence.
 
 ### Community
 
@@ -335,6 +331,14 @@ Dates were last checked in January 2027. Please confirm them on the conference w
 ### Research Groups
 
 - [PSE Research Groups](GROUPS.md) - Academic groups by country, with topics, GitHub organisations and an [interactive map](data/groups.geojson). Additions are welcome.
+
+### Awards and Competitions
+
+- [Awards and Competitions](AWARDS.md) - Career, thesis and paper awards, and contests for students and researchers.
+
+### Schools and Seminars
+
+- [Schools, Short Courses and Seminars](SCHOOLS.md) - Recurring summer and winter schools, short courses, seminar series and recorded lectures.
 
 ### Related Lists
 

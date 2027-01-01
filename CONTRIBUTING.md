@@ -12,4 +12,6 @@ Suggest an addition or correction by opening a pull request or an issue.
 
 To add a research group, use the [form](../../issues/new?template=research-group.yml) or add a row to [data/groups.csv](data/groups.csv). `GROUPS.md` and the map are generated from that file, and entries are sorted automatically.
 
+To add a dataset, an award or competition, or a school, course or seminar series, use the [form](../../issues/new?template=list-entry.yml) or add a row to the matching file in [data](data). `DATASETS.md`, `AWARDS.md` and `SCHOOLS.md` are generated in the same way.
+
 By contributing, you agree to release your contribution under the [CC0 1.0](LICENSE) licence.
