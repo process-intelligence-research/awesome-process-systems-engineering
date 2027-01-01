@@ -18,8 +18,8 @@ COLUMNS = ["group", "lead", "university", "city", "country", "country_code",
            "latitude", "longitude", "topics", "website", "github"]
 REQUIRED = [c for c in COLUMNS if c != "github"]
 TOPICS = ["modelling and simulation", "optimization", "design and synthesis", "control",
-          "planning and scheduling", "data and AI", "sustainability", "energy systems",
-          "bioprocesses", "safety"]
+          "planning and scheduling", "data and AI", "agentic AI", "sustainability",
+          "energy systems", "bioprocesses", "safety"]
 
 INTRO = """# Process Systems Engineering Research Groups
 

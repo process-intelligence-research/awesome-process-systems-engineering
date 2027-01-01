@@ -24,6 +24,26 @@
   {
    "type": "Feature",
    "properties": {
+    "group": "Process Systems Engineering Group (PLAPIQUI)",
+    "lead": "María Soledad Díaz; Aníbal M. Blanco",
+    "university": "National University of the South (UNS) / CONICET",
+    "city": "Bahía Blanca",
+    "country": "Argentina",
+    "country_code": "AR",
+    "topics": "optimization; design and synthesis; planning and scheduling",
+    "website": "https://www.plapiqui.conicet.gov.ar/ingenieria-de-sistemas-de-procesos/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -62.233,
+     -38.666
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "group": "Computer Process Control Group",
     "lead": "Jie Bao",
     "university": "UNSW Sydney",
@@ -78,6 +98,26 @@
     "coordinates": [
      3.708,
      51.0606
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Products, Environment, and Processes (PEPs)",
+    "lead": "Grégoire Léonard",
+    "university": "University of Liège",
+    "city": "Liège",
+    "country": "Belgium",
+    "country_code": "BE",
+    "topics": "modelling and simulation; sustainability; energy systems",
+    "website": "https://www.chemeng.uliege.be/cms/c_3623596/en/chemeng-products-environment-and-processes-peps"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.565,
+     50.584
     ]
    }
   },
@@ -219,6 +259,26 @@
     "coordinates": [
      116.3265,
      40.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Institute of Industry Intelligence and Systems Engineering",
+    "lead": "Xi Chen",
+    "university": "Zhejiang University",
+    "city": "Hangzhou",
+    "country": "China",
+    "country_code": "CN",
+    "topics": "modelling and simulation; optimization; control",
+    "website": "https://person.zju.edu.cn/en/xichen"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.123,
+     30.264
     ]
    }
   },
@@ -399,6 +459,26 @@
     "coordinates": [
      7.7535,
      49.424
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Chair of Fluid Process Engineering",
+    "lead": "Marcus Grünewald",
+    "university": "Ruhr University Bochum",
+    "city": "Bochum",
+    "country": "Germany",
+    "country_code": "DE",
+    "topics": "design and synthesis; modelling and simulation; energy systems",
+    "website": "https://fluidvt.ruhr-uni-bochum.de/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.261,
+     51.445
     ]
    }
   },
@@ -815,7 +895,7 @@
     "city": "Delft",
     "country": "Netherlands",
     "country_code": "NL",
-    "topics": "data and AI; design and synthesis; optimization",
+    "topics": "agentic AI; data and AI; design and synthesis; optimization",
     "website": "https://www.pi-research.org/",
     "github": "https://github.com/process-intelligence-research"
    },
@@ -931,6 +1011,26 @@
   {
    "type": "Feature",
    "properties": {
+    "group": "Process Systems Engineering research (Tan and Aviso)",
+    "lead": "Raymond R. Tan; Kathleen B. Aviso",
+    "university": "De La Salle University",
+    "city": "Manila",
+    "country": "Philippines",
+    "country_code": "PH",
+    "topics": "optimization; design and synthesis; sustainability",
+    "website": "https://www.dlsu.edu.ph/?p=93708"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.9932,
+     14.5648
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "group": "Process Systems Engineering Group, LEPABE",
     "lead": "Fernando Gomes Martins",
     "university": "University of Porto",
@@ -991,6 +1091,26 @@
   {
    "type": "Feature",
    "properties": {
+    "group": "Process Systems Engineering research (Karimi)",
+    "lead": "Iftekhar A. Karimi",
+    "university": "National University of Singapore",
+    "city": "Singapore",
+    "country": "Singapore",
+    "country_code": "SG",
+    "topics": "optimization; planning and scheduling; energy systems",
+    "website": "https://cde.nus.edu.sg/chbe/staff/karimi-iftekhar-abubakar/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.7736,
+     1.2996
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "group": "Wu Research Group",
     "lead": "Zhe Wu",
     "university": "National University of Singapore",
@@ -1003,7 +1123,7 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     103.7716,
+     103.7696,
      1.2996
     ]
    }
@@ -1045,6 +1165,26 @@
     "coordinates": [
      15.64,
      46.56
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Machine Learning Research Group",
+    "lead": "Tobi Louw",
+    "university": "Stellenbosch University",
+    "city": "Stellenbosch",
+    "country": "South Africa",
+    "country_code": "ZA",
+    "topics": "data and AI; modelling and simulation; control",
+    "website": "https://www.su.ac.za/en/node/18706"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.866,
+     -33.928
     ]
    }
   },
@@ -1474,6 +1614,27 @@
   {
    "type": "Feature",
    "properties": {
+    "group": "PRISM (Process Research and Intelligent Systems Modeling)",
+    "lead": "John D. Hedengren",
+    "university": "Brigham Young University",
+    "city": "Provo",
+    "country": "United States",
+    "country_code": "US",
+    "topics": "control; optimization; data and AI",
+    "website": "https://apm.byu.edu/prism",
+    "github": "https://github.com/BYU-PRISM"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.648,
+     40.247
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "group": "Center for Advanced Process Decision-making (CAPD)",
     "lead": "Lorenz Biegler; David C. Miller",
     "university": "Carnegie Mellon University",
@@ -1508,6 +1669,26 @@
     "coordinates": [
      -79.94623,
      40.4433
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Complex Resilient Intelligent Systems (CRIS) Lab",
+    "lead": "Venkat Venkatasubramanian",
+    "university": "Columbia University",
+    "city": "New York",
+    "country": "United States",
+    "country_code": "US",
+    "topics": "data and AI; safety; design and synthesis",
+    "website": "https://cris.cheme.columbia.edu/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -73.96,
+     40.809
     ]
    }
   },
@@ -1820,6 +2001,47 @@
   {
    "type": "Feature",
    "properties": {
+    "group": "Daoutidis Research Group",
+    "lead": "Prodromos Daoutidis",
+    "university": "University of Minnesota",
+    "city": "Minneapolis",
+    "country": "United States",
+    "country_code": "US",
+    "topics": "control; optimization; energy systems",
+    "website": "https://daoutidis.cems.umn.edu/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -93.23017,
+     44.9745
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Decision Discovery and Optimization Lab (Zhang Group)",
+    "lead": "Qi Zhang",
+    "university": "University of Minnesota",
+    "city": "Minneapolis",
+    "country": "United States",
+    "country_code": "US",
+    "topics": "optimization; planning and scheduling; energy systems",
+    "website": "https://qizh.cems.umn.edu/",
+    "github": "https://github.com/ddolab"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -93.23583,
+     44.9745
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "group": "Dowling Lab",
     "lead": "Alexander W. Dowling",
     "university": "University of Notre Dame",
@@ -1901,6 +2123,26 @@
   {
    "type": "Feature",
    "properties": {
+    "group": "Paulson Research Group",
+    "lead": "Joel A. Paulson",
+    "university": "University of Wisconsin-Madison",
+    "city": "Madison",
+    "country": "United States",
+    "country_code": "US",
+    "topics": "data and AI; optimization; control",
+    "website": "https://engineering.wisc.edu/directory/profile/joel-paulson"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -89.41387,
+     43.07833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "group": "Scalable Systems Laboratory (Zavala Lab)",
     "lead": "Victor M. Zavala",
     "university": "University of Wisconsin-Madison",
@@ -1914,8 +2156,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -89.41524,
-     43.0766
+     -89.41387,
+     43.07487
     ]
    }
   },

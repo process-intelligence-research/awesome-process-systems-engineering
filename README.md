@@ -227,7 +227,7 @@ Process systems engineering is about modelling, optimizing, designing and operat
 - [CFIHOS](https://www.iogp.org/blog/standards/new-initiative-will-ease-information-handover/) - Standard for information handover in capital facility projects, hosted by IOGP.
 - [DEXPI](https://dexpi.org) - Data exchange standard for the process industry, focused on piping and instrumentation diagrams.
 - [FMI](https://github.com/modelica/fmi-standard) - Functional Mock-up Interface, a free standard for exchanging dynamic models between tools.
-- [MTP](https://vdi.de/en/home/vdi-standards/details/vdivdenamur-2658-blatt-1-automation-engineering-of-modular-systems-in-the-process-industry-general-concept-and-interfaces) - Module Type Package for the automation of modular plants, defined in VDI/VDE/NAMUR 2658.
+- [MTP](https://www.profibus.com/technologies/mtp) - Module Type Package for the automation of modular plants, defined in VDI/VDE/NAMUR 2658.
 - [OPC UA](https://opcfoundation.org/developer-tools/specifications-unified-architecture) - Communication standard for industrial data, with a [companion specification for DEXPI](https://opcfoundation.org/markets-collaboration/dexpi/).
 
 ### Knowledge Graphs and Ontologies

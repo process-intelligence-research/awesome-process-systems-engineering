@@ -6,13 +6,14 @@ Academic groups working on process systems engineering (PSE), sorted by country 
 
 **Map:** [open the interactive map](data/groups.geojson). **Who is listed:** groups at universities or public research institutes with an active web page and recent work in PSE.
 
-96 groups in 34 countries.
+108 groups in 35 countries.
 
 ## 🇦🇷 Argentina
 
 | Group | Lead | University | City | Topics | Code |
 | --- | --- | --- | --- | --- | --- |
 | [INGAR Institute of Development and Design](https://santafe.conicet.gov.ar/ingar/) | Miguel C. Mussati | National Technological University (UTN) / CONICET | Santa Fe | optimization, design and synthesis, planning and scheduling |  |
+| [Process Systems Engineering Group (PLAPIQUI)](https://www.plapiqui.conicet.gov.ar/ingenieria-de-sistemas-de-procesos/) | María Soledad Díaz, Aníbal M. Blanco | National University of the South (UNS) / CONICET | Bahía Blanca | optimization, design and synthesis, planning and scheduling |  |
 
 ## 🇦🇺 Australia
 
@@ -31,6 +32,7 @@ Academic groups working on process systems engineering (PSE), sorted by country 
 | Group | Lead | University | City | Topics | Code |
 | --- | --- | --- | --- | --- | --- |
 | [Chemical and Biochemical Process Technology and Control (BioTeC+)](https://cit.kuleuven.be/biotec) | Jan Van Impe | KU Leuven | Ghent | modelling and simulation, control, bioprocesses |  |
+| [Products, Environment, and Processes (PEPs)](https://www.chemeng.uliege.be/cms/c_3623596/en/chemeng-products-environment-and-processes-peps) | Grégoire Léonard | University of Liège | Liège | modelling and simulation, sustainability, energy systems |  |
 
 ## 🇨🇦 Canada
 
@@ -48,6 +50,7 @@ Academic groups working on process systems engineering (PSE), sorted by country 
 | --- | --- | --- | --- | --- | --- |
 | [Key Laboratory of Smart Manufacturing in Energy Chemical Process](https://smecp-lab.ecust.edu.cn/_t508/main.htm) | Feng Qian | East China University of Science and Technology | Shanghai | optimization, control, planning and scheduling |  |
 | [Smart Systems Engineering Group](https://www.chemeng.tsinghua.edu.cn/en/info/1049/1223.htm) | Xiaonan Wang | Tsinghua University | Beijing | data and AI, energy systems, sustainability |  |
+| [Institute of Industry Intelligence and Systems Engineering](https://person.zju.edu.cn/en/xichen) | Xi Chen | Zhejiang University | Hangzhou | modelling and simulation, optimization, control |  |
 
 ## 🇩🇰 Denmark
 
@@ -77,6 +80,7 @@ Academic groups working on process systems engineering (PSE), sorted by country 
 | [Process Synthesis and Process Dynamics](https://www.mpi-magdeburg.mpg.de/psd) | Achim Kienle | Max Planck Institute for Dynamics of Complex Technical Systems | Magdeburg | modelling and simulation, control, design and synthesis |  |
 | [Process Systems Engineering](https://www.mpi-magdeburg.mpg.de/pse) | Kai Sundmacher | Max Planck Institute for Dynamics of Complex Technical Systems | Magdeburg | design and synthesis, modelling and simulation, sustainability |  |
 | [Laboratory of Engineering Thermodynamics (LTD)](https://mv.rptu.de/en/dpts/ltd) | Fabian Jirasek | RPTU Kaiserslautern-Landau | Kaiserslautern | modelling and simulation, optimization, data and AI |  |
+| [Chair of Fluid Process Engineering](https://fluidvt.ruhr-uni-bochum.de/) | Marcus Grünewald | Ruhr University Bochum | Bochum | design and synthesis, modelling and simulation, energy systems |  |
 | [Process Systems Engineering (AVT.SVT)](https://www.avt.rwth-aachen.de/cms/avt/forschung/~ioaf/systemverfahrenstechnik/?lidx=1) | Alexander Mitsos | RWTH Aachen University | Aachen | optimization, modelling and simulation, energy systems | [GitHub](https://github.com/rwth-avt-svt) |
 | [Laboratory of Chemical Process Engineering](https://ctv.cs.tum.de/en/) | Jakob Burger | Technical University of Munich | Straubing | modelling and simulation, design and synthesis |  |
 | [Machine Learning for Sustainable Processes and Materials (GrimmLab)](https://mlp.cs.tum.de/en/) | Dominik Grimm | Technical University of Munich | Straubing | data and AI, bioprocesses | [GitHub](https://github.com/grimmlab) |
@@ -137,7 +141,7 @@ Academic groups working on process systems engineering (PSE), sorted by country 
 
 | Group | Lead | University | City | Topics | Code |
 | --- | --- | --- | --- | --- | --- |
-| [Process Intelligence Research](https://www.pi-research.org/) | Artur M. Schweidtmann | Delft University of Technology | Delft | data and AI, design and synthesis, optimization | [GitHub](https://github.com/process-intelligence-research) |
+| [Process Intelligence Research](https://www.pi-research.org/) | Artur M. Schweidtmann | Delft University of Technology | Delft | agentic AI, data and AI, design and synthesis, optimization | [GitHub](https://github.com/process-intelligence-research) |
 | [Process Systems Engineering Section](https://www.tudelft.nl/en/faculty-of-applied-sciences/about-faculty/departments/chemical-engineering/about-the-department/process-systems-engineering) | Anton A. Kiss | Delft University of Technology | Delft | design and synthesis, modelling and simulation, sustainability |  |
 | [Smart Process Operations and Control Lab (SPROC)](https://www.tue.nl/en/research/research-groups/control-systems/smart-process-operations-and-control-lab) | Leyla Özkan | Eindhoven University of Technology | Eindhoven | control, modelling and simulation, optimization |  |
 | [Process Systems Engineering (Sustainable Process Technology)](https://people.utwente.nl/e.zondervan) | Edwin Zondervan | University of Twente | Enschede | design and synthesis, optimization, energy systems |  |
@@ -153,6 +157,12 @@ Academic groups working on process systems engineering (PSE), sorted by country 
 | Group | Lead | University | City | Topics | Code |
 | --- | --- | --- | --- | --- | --- |
 | [Process Systems Engineering](https://www.ntnu.edu/chemeng/research/pse) | Johannes Jäschke, Sigurd Skogestad | Norwegian University of Science and Technology | Trondheim | control, optimization, modelling and simulation |  |
+
+## 🇵🇭 Philippines
+
+| Group | Lead | University | City | Topics | Code |
+| --- | --- | --- | --- | --- | --- |
+| [Process Systems Engineering research (Tan and Aviso)](https://www.dlsu.edu.ph/?p=93708) | Raymond R. Tan, Kathleen B. Aviso | De La Salle University | Manila | optimization, design and synthesis, sustainability |  |
 
 ## 🇵🇹 Portugal
 
@@ -176,6 +186,7 @@ Academic groups working on process systems engineering (PSE), sorted by country 
 
 | Group | Lead | University | City | Topics | Code |
 | --- | --- | --- | --- | --- | --- |
+| [Process Systems Engineering research (Karimi)](https://cde.nus.edu.sg/chbe/staff/karimi-iftekhar-abubakar/) | Iftekhar A. Karimi | National University of Singapore | Singapore | optimization, planning and scheduling, energy systems |  |
 | [Wu Research Group](https://blog.nus.edu.sg/wulab/) | Zhe Wu | National University of Singapore | Singapore | control, data and AI, optimization |  |
 
 ## 🇸🇰 Slovakia
@@ -194,6 +205,7 @@ Academic groups working on process systems engineering (PSE), sorted by country 
 
 | Group | Lead | University | City | Topics | Code |
 | --- | --- | --- | --- | --- | --- |
+| [Machine Learning Research Group](https://www.su.ac.za/en/node/18706) | Tobi Louw | Stellenbosch University | Stellenbosch | data and AI, modelling and simulation, control |  |
 | [Process Modelling and Optimisation Group](https://ebe.uct.ac.za/department-chemical-engineering/research/process-modelling-and-optimisation) | Adeniyi Isafiade | University of Cape Town | Cape Town | modelling and simulation, optimization, design and synthesis |  |
 
 ## 🇰🇷 South Korea
@@ -250,8 +262,10 @@ Academic groups working on process systems engineering (PSE), sorted by country 
 
 | Group | Lead | University | City | Topics | Code |
 | --- | --- | --- | --- | --- | --- |
+| [PRISM (Process Research and Intelligent Systems Modeling)](https://apm.byu.edu/prism) | John D. Hedengren | Brigham Young University | Provo | control, optimization, data and AI | [GitHub](https://github.com/BYU-PRISM) |
 | [Center for Advanced Process Decision-making (CAPD)](https://capd.cheme.cmu.edu/) | Lorenz Biegler, David C. Miller | Carnegie Mellon University | Pittsburgh | optimization, design and synthesis, planning and scheduling |  |
 | [Grossmann Research Group](https://egon.cheme.cmu.edu/) | Ignacio Grossmann | Carnegie Mellon University | Pittsburgh | optimization, design and synthesis, planning and scheduling |  |
+| [Complex Resilient Intelligent Systems (CRIS) Lab](https://cris.cheme.columbia.edu/) | Venkat Venkatasubramanian | Columbia University | New York | data and AI, safety, design and synthesis |  |
 | [PEESE (Process-Energy-Environmental Systems Engineering)](https://www.peese.org/) | Fengqi You | Cornell University | Ithaca | optimization, data and AI, sustainability | [GitHub](https://github.com/PEESEgroup) |
 | [Data-Driven Process Systems Engineering Lab (DDPSE)](https://ddpse.github.io/) | Fani Boukouvala | Georgia Institute of Technology | Atlanta | data and AI, optimization, modelling and simulation | [GitHub](https://github.com/DDPSE) |
 | [Braatz Group](https://web.mit.edu/braatzgroup/index.html) | Richard D. Braatz | Massachusetts Institute of Technology | Cambridge | control, modelling and simulation, bioprocesses |  |
@@ -267,9 +281,12 @@ Academic groups working on process systems engineering (PSE), sorted by country 
 | [Process Systems and Operations Research Laboratory (PSORLab)](https://psor.uconn.edu/) | Matthew D. Stuber | University of Connecticut | Storrs | optimization, modelling and simulation, design and synthesis | [GitHub](https://github.com/PSORLab) |
 | [ProOptiMA Lab (Process Optimization, Modeling and Analysis Laboratory)](https://www.mierapetritou.com/) | Marianthi Ierapetritou | University of Delaware | Newark | modelling and simulation, optimization, bioprocesses |  |
 | [Guest Research Group (Quantitative Sustainable Design)](http://engineeringforsustainability.com/) | Jeremy Guest | University of Illinois Urbana-Champaign | Urbana | sustainability, design and synthesis, bioprocesses | [GitHub](https://github.com/QSD-Group) |
+| [Daoutidis Research Group](https://daoutidis.cems.umn.edu/) | Prodromos Daoutidis | University of Minnesota | Minneapolis | control, optimization, energy systems |  |
+| [Decision Discovery and Optimization Lab (Zhang Group)](https://qizh.cems.umn.edu/) | Qi Zhang | University of Minnesota | Minneapolis | optimization, planning and scheduling, energy systems | [GitHub](https://github.com/ddolab) |
 | [Dowling Lab](https://dowlinglab.nd.edu/) | Alexander W. Dowling | University of Notre Dame | Notre Dame | optimization, data and AI, energy systems | [GitHub](https://github.com/dowlinglab) |
 | [LENS²E (Laboratory for Energy and Sustainable Systems Engineering)](https://sites.usc.edu/lense/) | Jay H. Lee | University of Southern California | Los Angeles | data and AI, sustainability, planning and scheduling |  |
 | [Process and Energy Systems Engineering Group](https://sites.utexas.edu/baldea/) | Michael Baldea | University of Texas at Austin | Austin | optimization, control, energy systems |  |
 | [Avraamidou Research Group (Circular Economy Systems Engineering)](https://avraamidougroup.che.wisc.edu/) | Styliani Avraamidou | University of Wisconsin-Madison | Madison | optimization, sustainability, modelling and simulation |  |
+| [Paulson Research Group](https://engineering.wisc.edu/directory/profile/joel-paulson) | Joel A. Paulson | University of Wisconsin-Madison | Madison | data and AI, optimization, control |  |
 | [Scalable Systems Laboratory (Zavala Lab)](https://zavalab.engr.wisc.edu/) | Victor M. Zavala | University of Wisconsin-Madison | Madison | optimization, modelling and simulation, data and AI | [GitHub](https://github.com/zavalab) |
 | [Advanced Process and Energy Systems Engineering Group](https://sites.google.com/a/mix.wvu.edu/pse-deb/home) | Debangsu Bhattacharyya | West Virginia University | Morgantown | modelling and simulation, control, energy systems |  |

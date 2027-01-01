@@ -31,7 +31,7 @@ body:
   - type: dropdown
     id: topics
     attributes:
-      label: Main topics (up to three)
+      label: Main topics (up to four)
       multiple: true
       options:
         - modelling and simulation
@@ -40,6 +40,7 @@ body:
         - control
         - planning and scheduling
         - data and AI
+        - agentic AI
         - sustainability
         - energy systems
         - bioprocesses
