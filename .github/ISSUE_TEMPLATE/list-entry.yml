@@ -1,0 +1,36 @@
+name: Add or correct a dataset, award or school
+description: Suggest an entry for the lists of datasets, awards and competitions, or schools and seminars
+title: "List entry: "
+body:
+  - type: dropdown
+    id: list
+    attributes:
+      label: Which list?
+      options:
+        - Datasets and benchmarks
+        - Awards and competitions
+        - Schools, short courses and seminars
+    validations: {required: true}
+  - type: input
+    id: name
+    attributes: {label: Name}
+    validations: {required: true}
+  - type: input
+    id: link
+    attributes: {label: Official page, placeholder: "https://"}
+    validations: {required: true}
+  - type: input
+    id: description
+    attributes: {label: Description in one sentence}
+    validations: {required: true}
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: "Datasets: size, format, licence, year, DOI. Awards: organiser, who can take part, how often, next deadline. Schools: organiser, place or online, how often, next date."
+  - type: dropdown
+    id: relation
+    attributes:
+      label: Your relation to the entry
+      options: [I am involved in it, I am not involved in it]
+    validations: {required: true}

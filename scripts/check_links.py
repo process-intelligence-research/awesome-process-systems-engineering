@@ -1,4 +1,4 @@
-"""Report links in README.md and GROUPS.md that look dead (404, 410 or unreachable).
+"""Report links in the README and the generated pages that look dead (404, 410 or unreachable).
 
 Sites that merely refuse automated requests (401, 403, 429 and similar) are not reported.
 """
@@ -26,10 +26,10 @@ def problem(url):
 
 
 urls = set()
-for name in ("README.md", "GROUPS.md"):
+for name in ("README.md", "GROUPS.md", "DATASETS.md", "AWARDS.md", "SCHOOLS.md"):
     urls.update(re.findall(r"\]\((https?://[^)\s]+)\)", (ROOT / name).read_text(encoding="utf-8")))
-# ORCID and ROR links are built from IDs that build_groups.py already validates.
-urls = sorted(u for u in urls if not u.startswith(("https://orcid.org/", "https://ror.org/")))
+# These links are built from IDs, which the build scripts already validate.
+urls = sorted(u for u in urls if not u.startswith(("https://orcid.org/", "https://ror.org/", "https://doi.org/")))
 with ThreadPoolExecutor(16) as pool:
     dead = [(u, p) for u, p in zip(urls, pool.map(problem, urls)) if p]
 print(f"Checked {len(urls)} links, {len(dead)} may be dead.\n")
