@@ -1,0 +1,56 @@
+name: Add or correct a research group
+description: Suggest an entry for the list and map of PSE research groups
+title: "Research group: "
+body:
+  - type: markdown
+    attributes:
+      value: Everything you enter here is public. Please give professional details only.
+  - type: input
+    id: group
+    attributes: {label: Group name}
+    validations: {required: true}
+  - type: input
+    id: lead
+    attributes: {label: Group lead(s)}
+    validations: {required: true}
+  - type: input
+    id: university
+    attributes: {label: University or institute}
+    validations: {required: true}
+  - type: input
+    id: place
+    attributes: {label: City and country}
+    validations: {required: true}
+  - type: input
+    id: website
+    attributes: {label: Group website, placeholder: "https://"}
+    validations: {required: true}
+  - type: input
+    id: github
+    attributes: {label: GitHub organisation (optional), placeholder: "https://github.com/"}
+  - type: dropdown
+    id: topics
+    attributes:
+      label: Main topics (up to three)
+      multiple: true
+      options:
+        - modelling and simulation
+        - optimization
+        - design and synthesis
+        - control
+        - planning and scheduling
+        - data and AI
+        - sustainability
+        - energy systems
+        - bioprocesses
+        - safety
+    validations: {required: true}
+  - type: dropdown
+    id: relation
+    attributes:
+      label: Your relation to the group
+      options: [I lead or belong to this group, I am not part of this group]
+    validations: {required: true}
+  - type: textarea
+    id: notes
+    attributes: {label: "What should be corrected, or anything else (optional)"}
