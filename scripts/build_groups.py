@@ -148,14 +148,14 @@ def markdown(rows):
 def geojson(rows):
     """One point per group. Groups at the same place are spread on a circle of about 200 m."""
     places = defaultdict(list)
-    for r in rows:
-        places[(float(r["latitude"]), float(r["longitude"]))].append(r["website"])
+    for n, r in enumerate(rows):
+        places[(float(r["latitude"]), float(r["longitude"]))].append(n)
     features = []
-    for r in rows:
+    for n, r in enumerate(rows):
         lat, lon = float(r["latitude"]), float(r["longitude"])
         here = places[(lat, lon)]
         if len(here) > 1:
-            angle = 2 * math.pi * here.index(r["website"]) / len(here)
+            angle = 2 * math.pi * here.index(n) / len(here)
             lat, lon = (round(lat + 0.002 * math.sin(angle), 5),
                         round(lon + 0.002 * math.cos(angle) / math.cos(math.radians(lat)), 5))
         props = {c: r[c] for c in COLUMNS if c not in ("latitude", "longitude") and r[c]}
