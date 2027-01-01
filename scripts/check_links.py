@@ -28,7 +28,8 @@ def problem(url):
 urls = set()
 for name in ("README.md", "GROUPS.md"):
     urls.update(re.findall(r"\]\((https?://[^)\s]+)\)", (ROOT / name).read_text(encoding="utf-8")))
-urls = sorted(urls)
+# ORCID and ROR links are built from IDs that build_groups.py already validates.
+urls = sorted(u for u in urls if not u.startswith(("https://orcid.org/", "https://ror.org/")))
 with ThreadPoolExecutor(16) as pool:
     dead = [(u, p) for u, p in zip(urls, pool.map(problem, urls)) if p]
 print(f"Checked {len(urls)} links, {len(dead)} may be dead.\n")

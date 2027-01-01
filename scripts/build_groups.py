@@ -4,6 +4,7 @@ Usage: python scripts/build_groups.py [--check]
 --check only validates the data and writes nothing. Needs Python 3.9+, no packages.
 """
 import csv
+import datetime
 import json
 import math
 import re
@@ -14,9 +15,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data" / "groups.csv"
-COLUMNS = ["group", "lead", "university", "city", "country", "country_code",
-           "latitude", "longitude", "topics", "website", "github"]
-REQUIRED = [c for c in COLUMNS if c != "github"]
+COLUMNS = ["group", "lead", "orcid", "university", "ror", "city", "country", "country_code",
+           "latitude", "longitude", "topics", "website", "github", "last_checked"]
+REQUIRED = [c for c in COLUMNS if c not in ("orcid", "github", "last_checked")]
 TOPICS = ["modelling and simulation", "optimization", "design and synthesis", "control",
           "planning and scheduling", "data and AI", "agentic AI", "sustainability",
           "energy systems", "bioprocesses", "safety"]
@@ -29,12 +30,31 @@ Academic groups working on process systems engineering (PSE), sorted by country 
 
 **Map:** [open the interactive map](data/groups.geojson). **Who is listed:** groups at universities or public research institutes with an active web page and recent work in PSE.
 
+Names link to [ORCID](https://orcid.org) records and universities to [ROR](https://ror.org) records where known. "Checked" is the day the entry was last compared with the group's or university's own page; it is empty if that has not been done yet.
+
 """
 
 
 def sort_key(text):
     plain = unicodedata.normalize("NFKD", text)
     return "".join(c for c in plain if not unicodedata.combining(c)).casefold()
+
+
+def orcid_ok(orcid):
+    """Check the format and the checksum (ISO 7064 mod 11-2) of an ORCID iD."""
+    if not re.fullmatch(r"(\d{4}-){3}\d{3}[\dX]", orcid):
+        return False
+    total = 0
+    for digit in orcid.replace("-", "")[:-1]:
+        total = (total + int(digit)) * 2
+    return "0123456789X"[(12 - total % 11) % 11] == orcid[-1]
+
+
+def date_ok(text):
+    try:
+        return datetime.date.fromisoformat(text).isoformat() == text
+    except ValueError:
+        return False
 
 
 def load():
@@ -71,6 +91,18 @@ def load():
         for c in ("website", "github"):
             if r[c] and not re.fullmatch(r"https?://[^\s()]+", r[c]):
                 bad(f"{c} must be a full URL without spaces or parentheses")
+        if r["orcid"]:
+            ids = r["orcid"].split("; ")
+            if len(ids) != len(r["lead"].split("; ")):
+                bad("orcid needs one entry per lead, in the same order, with - where unknown")
+            for i in ids:
+                if i != "-" and not orcid_ok(i):
+                    bad(f"invalid ORCID iD '{i}'")
+        for i in r["ror"].split("; "):
+            if not re.fullmatch(r"0[a-z0-9]{6}\d{2}", i):
+                bad(f"invalid ROR ID '{i}', use the last part of the ror.org address")
+        if r["last_checked"] and not date_ok(r["last_checked"]):
+            bad("last_checked must be a date such as 2027-01-31")
         key = (r["group"].casefold(), r["university"].casefold())
         if key in seen:
             bad("listed twice")
@@ -84,6 +116,19 @@ def flag(code):
     return "".join(chr(0x1F1E6 + ord(c) - ord("A")) for c in code)
 
 
+def leads(r):
+    names = r["lead"].split("; ")
+    ids = r["orcid"].split("; ") if r["orcid"] else ["-"] * len(names)
+    return ", ".join(n if i == "-" else f"[{n}](https://orcid.org/{i})" for n, i in zip(names, ids))
+
+
+def university(r):
+    ids = r["ror"].split("; ")
+    if len(ids) == 1:
+        return f"[{r['university']}](https://ror.org/{ids[0]})"
+    return r["university"] + " (" + ", ".join(f"[ROR](https://ror.org/{i})" for i in ids) + ")"
+
+
 def markdown(rows):
     countries = defaultdict(list)
     for r in rows:
@@ -91,12 +136,12 @@ def markdown(rows):
     out = [INTRO, f"{len(rows)} groups in {len(countries)} countries.\n"]
     for (country, code), members in countries.items():
         out.append(f"\n## {flag(code)} {country}\n\n"
-                   "| Group | Lead | University | City | Topics | Code |\n"
-                   "| --- | --- | --- | --- | --- | --- |\n")
+                   "| Group | Lead | University | City | Topics | Code | Checked |\n"
+                   "| --- | --- | --- | --- | --- | --- | --- |\n")
         for r in members:
             code_link = f"[GitHub]({r['github']})" if r["github"] else ""
-            out.append(f"| [{r['group']}]({r['website']}) | {r['lead'].replace('; ', ', ')} | {r['university']} "
-                       f"| {r['city']} | {r['topics'].replace('; ', ', ')} | {code_link} |\n")
+            out.append(f"| [{r['group']}]({r['website']}) | {leads(r)} | {university(r)} "
+                       f"| {r['city']} | {r['topics'].replace('; ', ', ')} | {code_link} | {r['last_checked']} |\n")
     return "".join(out)
 
 

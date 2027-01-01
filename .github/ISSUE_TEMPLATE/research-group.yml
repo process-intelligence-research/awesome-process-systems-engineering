@@ -14,6 +14,9 @@ body:
     attributes: {label: Group lead(s)}
     validations: {required: true}
   - type: input
+    id: orcid
+    attributes: {label: "ORCID iD of the lead(s) (optional)", placeholder: "0000-0000-0000-0000"}
+  - type: input
     id: university
     attributes: {label: University or institute}
     validations: {required: true}
