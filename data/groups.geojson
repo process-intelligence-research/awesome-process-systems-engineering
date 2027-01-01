@@ -1028,6 +1028,50 @@
   {
    "type": "Feature",
    "properties": {
+    "group": "Kiss Group (PSE Section)",
+    "lead": "Anton A. Kiss",
+    "university": "Delft University of Technology",
+    "ror": "02e2c7k09",
+    "city": "Delft",
+    "country": "Netherlands",
+    "country_code": "NL",
+    "topics": "design and synthesis; modelling and simulation; control",
+    "website": "https://www.tudelft.nl/tnw/over-faculteit/afdelingen/chemical-engineering/principal-investigators/tony-kiss",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.38125,
+     51.99
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Low Carbon Systems and Technologies (Ramírez Ramírez, PSE Section)",
+    "lead": "Andrea Ramírez Ramírez",
+    "university": "Delft University of Technology",
+    "ror": "02e2c7k09",
+    "city": "Delft",
+    "country": "Netherlands",
+    "country_code": "NL",
+    "topics": "sustainability; energy systems",
+    "website": "https://www.tudelft.nl/tnw/over-faculteit/afdelingen/chemical-engineering/principal-investigators/andrea-ramirez-ramirez",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.379,
+     51.9919
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "group": "Process Intelligence Research",
     "lead": "Artur M. Schweidtmann",
     "orcid": "0000-0001-8885-6847",
@@ -1044,8 +1088,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     4.38125,
-     51.99
+     4.37537,
+     51.99118
     ]
    }
   },
@@ -1067,8 +1111,31 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     4.37475,
-     51.99
+     4.37537,
+     51.98882
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Somoza-Tornos Group (PSE Section)",
+    "lead": "Ana Somoza-Tornos",
+    "orcid": "0000-0002-4715-204X",
+    "university": "Delft University of Technology",
+    "ror": "02e2c7k09",
+    "city": "Delft",
+    "country": "Netherlands",
+    "country_code": "NL",
+    "topics": "sustainability; optimization; design and synthesis",
+    "website": "https://www.tudelft.nl/tnw/over-faculteit/afdelingen/chemical-engineering/principal-investigators/ana-somoza-tornos",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.379,
+     51.9881
     ]
    }
   },

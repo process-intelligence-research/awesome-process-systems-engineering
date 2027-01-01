@@ -8,7 +8,7 @@ Academic groups working on process systems engineering (PSE), sorted by country 
 
 Names link to [ORCID](https://orcid.org) records and universities to [ROR](https://ror.org) records where known. "Checked" is the day the entry was last compared with the group's or university's own page; it is empty if that has not been done yet.
 
-109 groups in 35 countries.
+112 groups in 35 countries.
 
 ## 🇦🇷 Argentina
 
@@ -144,8 +144,11 @@ Names link to [ORCID](https://orcid.org) records and universities to [ROR](https
 | Group | Lead | University | City | Topics | Code | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
 | [AI for Bioscience (Weber), Delft Bioinformatics Lab](https://www.tudelft.nl/ewi/over-de-faculteit/afdelingen/intelligent-systems/pattern-recognition-bioinformatics/the-delft-bioinformatics-lab/people/jana-m-weber) | [Jana M. Weber](https://orcid.org/0000-0002-2867-0087) | [Delft University of Technology](https://ror.org/02e2c7k09) | Delft | data and AI, bioprocesses, sustainability |  | 2027-01-01 |
+| [Kiss Group (PSE Section)](https://www.tudelft.nl/tnw/over-faculteit/afdelingen/chemical-engineering/principal-investigators/tony-kiss) | Anton A. Kiss | [Delft University of Technology](https://ror.org/02e2c7k09) | Delft | design and synthesis, modelling and simulation, control |  | 2027-01-01 |
+| [Low Carbon Systems and Technologies (Ramírez Ramírez, PSE Section)](https://www.tudelft.nl/tnw/over-faculteit/afdelingen/chemical-engineering/principal-investigators/andrea-ramirez-ramirez) | Andrea Ramírez Ramírez | [Delft University of Technology](https://ror.org/02e2c7k09) | Delft | sustainability, energy systems |  | 2027-01-01 |
 | [Process Intelligence Research](https://www.pi-research.org/) | [Artur M. Schweidtmann](https://orcid.org/0000-0001-8885-6847) | [Delft University of Technology](https://ror.org/02e2c7k09) | Delft | agentic AI, data and AI, design and synthesis, optimization | [GitHub](https://github.com/process-intelligence-research) | 2027-01-01 |
 | [Process Systems Engineering Section](https://www.tudelft.nl/en/faculty-of-applied-sciences/about-faculty/departments/chemical-engineering/about-the-department/process-systems-engineering) | Anton A. Kiss, Andrea Ramírez Ramírez, [Ana Somoza-Tornos](https://orcid.org/0000-0002-4715-204X) | [Delft University of Technology](https://ror.org/02e2c7k09) | Delft | design and synthesis, modelling and simulation, sustainability |  | 2027-01-01 |
+| [Somoza-Tornos Group (PSE Section)](https://www.tudelft.nl/tnw/over-faculteit/afdelingen/chemical-engineering/principal-investigators/ana-somoza-tornos) | [Ana Somoza-Tornos](https://orcid.org/0000-0002-4715-204X) | [Delft University of Technology](https://ror.org/02e2c7k09) | Delft | sustainability, optimization, design and synthesis |  | 2027-01-01 |
 | [Smart Process Operations and Control Lab (SPROC)](https://www.tue.nl/en/research/research-groups/control-systems/smart-process-operations-and-control-lab) | Leyla Özkan | [Eindhoven University of Technology](https://ror.org/02c2kyt77) | Eindhoven | control, modelling and simulation, optimization |  | 2027-01-01 |
 | [Process Systems Engineering (Sustainable Process Technology)](https://people.utwente.nl/e.zondervan) | Edwin Zondervan | [University of Twente](https://ror.org/006hf6230) | Enschede | design and synthesis, optimization, energy systems |  | 2027-01-01 |
 
