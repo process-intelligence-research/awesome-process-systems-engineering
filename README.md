@@ -41,6 +41,7 @@ Process systems engineering is about modelling, optimizing, designing and operat
 - [Resources](#resources)
   - [Datasets and Benchmarks](#datasets-and-benchmarks)
   - [Community](#community)
+  - [Conferences](#conferences)
   - [Related Lists](#related-lists)
 
 ## Modelling and Simulation
@@ -286,7 +287,27 @@ Process systems engineering is about modelling, optimizing, designing and operat
 ### Community
 
 - [CACHE](https://cache.org/) - Non-profit supporting computing in chemical engineering education.
+- [CAPE Working Party](https://cape-wp.com/) - Working party of the European Federation of Chemical Engineering on computer-aided process engineering, which runs the ESCAPE and CAPE Forum conferences and awards prizes.
 - [PSE Community](https://psecommunity.org) - Conferences, jobs, teaching material and LAPSE, the open archive for process systems engineering.
+
+### Conferences
+
+Dates were last checked in January 2027. Please confirm them on the conference website before planning a trip.
+
+| Conference | Focus | Held | Next edition |
+| --- | --- | --- | --- |
+| [ADCHEM](https://www.adchem2027.org/) | Advanced control of chemical processes (IFAC symposium) | Every 3 years | 13–16 July 2027, Hong Kong |
+| [AIChE Annual Meeting](https://www.aiche.org/conferences/aiche-annual-meeting) | All of chemical engineering, including computing and systems technology | Yearly | 31 October – 4 November 2027, San Diego, USA |
+| [CAPE Forum](https://cape-wp.com/events/cape_forum_series/) | Small, discussion-focused meeting on computer-aided process engineering | Yearly | To be announced (last: 2026, Salamanca, Spain) |
+| [DYCOPS](https://www.dycops2025.org/) | Dynamics and control of process systems, including biosystems (IFAC symposium) | Every 3 years | 20–24 August 2028, Guanajuato, Mexico |
+| [ECCE](https://www.ecce-ecab2027.org/) | All of chemical engineering, held jointly with the biotechnology congress ECAB | Every 2 years | 13–16 September 2027, Edinburgh, UK |
+| [ESCAPE](https://www.escape37.com/) | Computer-aided process engineering, the main European PSE conference | Yearly | 7–10 June 2027, Trondheim, Norway |
+| [FOCAPD](https://focapd.cache.org/) | Foundations of computer-aided process design | Every 5 years | To be announced (last: 2024, Breckenridge, USA) |
+| [FOCAPO/CPC](https://focapo-cpc.cache.org/) | Foundations of process operations and chemical process control | Every 5 years | 10–14 January 2027, Tucson, USA |
+| [FOPAM](https://fopam.cache.org/) | Foundations of process analytics and machine learning | Every 3 years | To be announced (last: 2026, Decatur, USA) |
+| [IFAC World Congress](https://ifac-control.org/conferences/24th-ifac-world-congress/) | All of automatic control, including process control | Every 3 years | 8–13 July 2029, Amsterdam, Netherlands |
+| [PSE](https://psecommunity.org/pse-2027-abstract-deadline-oct-2) | Process systems engineering, the main international conference of the field | Every 3 years | 20–23 June 2027, Puerto Vallarta, Mexico |
+| [PSE Asia](https://pseasia2026.org/) | Process systems engineering in Asia | Every 2 years | To be announced (last: 2026, Seoul, South Korea) |
 
 ### Related Lists
 
