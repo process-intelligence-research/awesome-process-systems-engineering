@@ -1,0 +1,36 @@
+name: Research groups
+
+on:
+  pull_request:
+    paths: ["data/groups.csv", "scripts/build_groups.py", ".github/workflows/groups.yml"]
+  push:
+    branches: [main]
+    paths: ["data/groups.csv", "scripts/build_groups.py"]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 scripts/build_groups.py
+
+  generate:
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 scripts/build_groups.py
+      - name: Commit the page and map if they changed
+        run: |
+          git add GROUPS.md data/groups.geojson
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update GROUPS.md and map"
+          git push

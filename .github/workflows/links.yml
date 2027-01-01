@@ -1,0 +1,29 @@
+name: Link check
+
+on:
+  schedule:
+    - cron: "17 6 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Check links and report dead ones in a single issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 scripts/check_links.py > report.md && { cat report.md; exit 0; }
+          cat report.md
+          grep -q "^Checked" report.md || exit 1
+          number=$(gh issue list --state open --search '"Links that may be dead" in:title' --json number --jq '.[0].number // empty')
+          if [ -n "$number" ]; then
+            gh issue edit "$number" --body-file report.md
+          else
+            gh issue create --title "Links that may be dead" --body-file report.md
+          fi

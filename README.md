@@ -42,6 +42,8 @@ Process systems engineering is about modelling, optimizing, designing and operat
   - [Datasets and Benchmarks](#datasets-and-benchmarks)
   - [Community](#community)
   - [Conferences](#conferences)
+  - [Journals](#journals)
+  - [Research Groups](#research-groups)
   - [Related Lists](#related-lists)
 
 ## Modelling and Simulation
@@ -225,7 +227,7 @@ Process systems engineering is about modelling, optimizing, designing and operat
 - [CFIHOS](https://www.iogp.org/blog/standards/new-initiative-will-ease-information-handover/) - Standard for information handover in capital facility projects, hosted by IOGP.
 - [DEXPI](https://dexpi.org) - Data exchange standard for the process industry, focused on piping and instrumentation diagrams.
 - [FMI](https://github.com/modelica/fmi-standard) - Functional Mock-up Interface, a free standard for exchanging dynamic models between tools.
-- [MTP](https://vdi.de/en/home/vdi-standards/details/vdivdenamur-2658-blatt-1-automation-engineering-of-modular-systems-in-the-process-industry-general-concept-and-interfaces) - Module Type Package for the automation of modular plants, defined in VDI/VDE/NAMUR 2658.
+- [MTP](https://www.profibus.com/technologies/mtp) - Module Type Package for the automation of modular plants, defined in VDI/VDE/NAMUR 2658.
 - [OPC UA](https://opcfoundation.org/developer-tools/specifications-unified-architecture) - Communication standard for industrial data, with a [companion specification for DEXPI](https://opcfoundation.org/markets-collaboration/dexpi/).
 
 ### Knowledge Graphs and Ontologies
@@ -308,6 +310,31 @@ Dates were last checked in January 2027. Please confirm them on the conference w
 | [IFAC World Congress](https://ifac-control.org/conferences/24th-ifac-world-congress/) | All of automatic control, including process control | Every 3 years | 8–13 July 2029, Amsterdam, Netherlands |
 | [PSE](https://psecommunity.org/pse-2027-abstract-deadline-oct-2) | Process systems engineering, the main international conference of the field | Every 3 years | 20–23 June 2027, Puerto Vallarta, Mexico |
 | [PSE Asia](https://pseasia2026.org/) | Process systems engineering in Asia | Every 2 years | To be announced (last: 2026, Seoul, South Korea) |
+
+### Journals
+
+"Full" means that every article is open access. "Optional" means that authors can choose it, usually for a fee.
+
+| Journal | Publisher | Focus | Open access |
+| --- | --- | --- | --- |
+| [ACS Sustainable Chemistry & Engineering](https://pubs.acs.org/journal/ascecg) | ACS | Green chemistry and sustainable processes | Optional |
+| [AIChE Journal](https://aiche.onlinelibrary.wiley.com/journal/15475905) | Wiley | All of chemical engineering, with a PSE section | Optional |
+| [Chemical Engineering Research and Design](https://www.sciencedirect.com/journal/chemical-engineering-research-and-design) | Elsevier, for IChemE | All of chemical engineering, including process design | Optional |
+| [Chemical Engineering Science](https://www.sciencedirect.com/journal/chemical-engineering-science) | Elsevier | Fundamentals of chemical engineering, including modelling | Optional |
+| [Computers & Chemical Engineering](https://www.sciencedirect.com/journal/computers-and-chemical-engineering) | Elsevier | The core PSE journal, covering computing and systems technology | Optional |
+| [Control Engineering Practice](https://www.sciencedirect.com/journal/control-engineering-practice) | Elsevier, for IFAC | Applied control, including process control | Optional |
+| [Digital Chemical Engineering](https://www.sciencedirect.com/journal/digital-chemical-engineering) | Elsevier, for IChemE | Digitalization, machine learning and digital twins | Full |
+| [IFAC-PapersOnLine](https://www.sciencedirect.com/journal/ifac-papersonline) | Elsevier, for IFAC | Proceedings of IFAC conferences such as ADCHEM and DYCOPS | Full |
+| [Industrial & Engineering Chemistry Research](https://pubs.acs.org/journal/iecred) | ACS | Applied chemistry and chemical engineering, with a PSE section | Optional |
+| [Journal of Global Optimization](https://link.springer.com/journal/10898) | Springer | Theory and algorithms of global optimization | Optional |
+| [Journal of Process Control](https://www.sciencedirect.com/journal/journal-of-process-control) | Elsevier, for IFAC | Control, monitoring and operation of processes | Optional |
+| [Optimization and Engineering](https://link.springer.com/journal/11081) | Springer | Optimization methods for engineering problems | Optional |
+| [Process Safety and Environmental Protection](https://www.sciencedirect.com/journal/process-safety-and-environmental-protection) | Elsevier, for IChemE | Process safety and environmental engineering | Optional |
+| [Systems & Control Transactions](https://psecommunity.org/sct) | PSE Press | Proceedings of PSE conferences such as ESCAPE and FOCAPD | Full |
+
+### Research Groups
+
+- [PSE Research Groups](GROUPS.md) - Academic groups by country, with topics, GitHub organisations and an [interactive map](data/groups.geojson). Additions are welcome.
 
 ### Related Lists
 

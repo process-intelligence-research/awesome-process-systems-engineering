@@ -1,0 +1,2547 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "INGAR Institute of Development and Design",
+    "lead": "Miguel C. Mussati",
+    "university": "National Technological University (UTN) / CONICET",
+    "ror": "04t730v47",
+    "city": "Santa Fe",
+    "country": "Argentina",
+    "country_code": "AR",
+    "topics": "optimization; design and synthesis; planning and scheduling",
+    "website": "https://santafe.conicet.gov.ar/ingar/",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.689,
+     -31.639
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Process Systems Engineering Group (PLAPIQUI)",
+    "lead": "María Soledad Díaz; Aníbal M. Blanco",
+    "orcid": "-; 0000-0003-2190-8619",
+    "university": "National University of the South (UNS) / CONICET",
+    "ror": "028crwz56",
+    "city": "Bahía Blanca",
+    "country": "Argentina",
+    "country_code": "AR",
+    "topics": "optimization; design and synthesis; planning and scheduling",
+    "website": "https://www.plapiqui.conicet.gov.ar/ingenieria-de-sistemas-de-procesos/",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -62.233,
+     -38.666
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Computer Process Control Group",
+    "lead": "Jie Bao",
+    "orcid": "0000-0002-6774-9863",
+    "university": "UNSW Sydney",
+    "ror": "03r8z3t63",
+    "city": "Sydney",
+    "country": "Australia",
+    "country_code": "AU",
+    "topics": "control; modelling and simulation; data and AI",
+    "website": "https://www.unsw.edu.au/research/computer-process-control-group",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.2313,
+     -33.9173
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Process Systems Engineering for Sustainable Resources (SustainPSE)",
+    "lead": "Stavros Papadokonstantakis",
+    "orcid": "0000-0002-7774-0192",
+    "university": "TU Wien",
+    "ror": "04d836q62",
+    "city": "Vienna",
+    "country": "Austria",
+    "country_code": "AT",
+    "topics": "modelling and simulation; design and synthesis; sustainability",
+    "website": "https://www.tuwien.at/en/tch/icebe/e166-06/e166-06-3-forschungsgruppe-prozesssystematik-fuer-nachhaltige-ressourcen",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.3675,
+     48.2014
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Chemical and Biochemical Process Technology and Control (BioTeC+)",
+    "lead": "Jan Van Impe",
+    "university": "KU Leuven",
+    "ror": "05f950310",
+    "city": "Ghent",
+    "country": "Belgium",
+    "country_code": "BE",
+    "topics": "modelling and simulation; control; bioprocesses",
+    "website": "https://cit.kuleuven.be/biotec",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.708,
+     51.0606
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Products, Environment, and Processes (PEPs)",
+    "lead": "Grégoire Léonard",
+    "orcid": "0000-0003-2237-8306",
+    "university": "University of Liège",
+    "ror": "00afp2z80",
+    "city": "Liège",
+    "country": "Belgium",
+    "country_code": "BE",
+    "topics": "modelling and simulation; sustainability; energy systems",
+    "website": "https://www.chemeng.uliege.be/cms/c_3623596/en/chemeng-products-environment-and-processes-peps",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.565,
+     50.584
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "McMaster Advanced Control Consortium (MACC)",
+    "lead": "Christopher L. E. Swartz",
+    "university": "McMaster University",
+    "ror": "02fa3aq29",
+    "city": "Hamilton",
+    "country": "Canada",
+    "country_code": "CA",
+    "topics": "control; optimization; data and AI",
+    "website": "https://macc.mcmaster.ca/macc/",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.9192,
+     43.2609
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Process Systems and Control Engineering Lab (PSACE)",
+    "lead": "Jinfeng Liu",
+    "university": "University of Alberta",
+    "ror": "0160cpw27",
+    "city": "Edmonton",
+    "country": "Canada",
+    "country_code": "CA",
+    "topics": "control; modelling and simulation; data and AI",
+    "website": "https://psacelab.org/site/",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.5263,
+     53.5232
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Data Analytics and Intelligent Systems (DAIS) Lab",
+    "lead": "Bhushan Gopaluni",
+    "university": "University of British Columbia",
+    "ror": "03rmrcq20",
+    "city": "Vancouver",
+    "country": "Canada",
+    "country_code": "CA",
+    "topics": "control; data and AI",
+    "website": "https://dais.chbe.ubc.ca/",
+    "github": "https://github.com/daisubc",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -123.246,
+     49.2606
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Chemical Process Optimization, Multiscale Modelling and Process Systems Group",
+    "lead": "Luis Ricardez-Sandoval",
+    "orcid": "0000-0001-9867-6778",
+    "university": "University of Waterloo",
+    "ror": "01aff2v68",
+    "city": "Waterloo",
+    "country": "Canada",
+    "country_code": "CA",
+    "topics": "optimization; modelling and simulation; design and synthesis",
+    "website": "https://uwaterloo.ca/chemical-process-optimization-multiscale-modelling-process-systems/",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.54214,
+     43.4723
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Pulsipher Research Group",
+    "lead": "Joshua Pulsipher",
+    "orcid": "0000-0002-7813-7870",
+    "university": "University of Waterloo",
+    "ror": "01aff2v68",
+    "city": "Waterloo",
+    "country": "Canada",
+    "country_code": "CA",
+    "topics": "optimization; data and AI; control",
+    "website": "https://pulsipher.info/",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.54766,
+     43.4723
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Key Laboratory of Smart Manufacturing in Energy Chemical Process",
+    "lead": "Feng Qian",
+    "university": "East China University of Science and Technology",
+    "ror": "01vyrm377",
+    "city": "Shanghai",
+    "country": "China",
+    "country_code": "CN",
+    "topics": "optimization; control; planning and scheduling",
+    "website": "https://smecp-lab.ecust.edu.cn/_t508/main.htm",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.424,
+     31.143
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Smart Systems Engineering Group",
+    "lead": "Xiaonan Wang",
+    "university": "Tsinghua University",
+    "ror": "03cve4549",
+    "city": "Beijing",
+    "country": "China",
+    "country_code": "CN",
+    "topics": "data and AI; energy systems; sustainability",
+    "website": "https://www.chemeng.tsinghua.edu.cn/en/info/1049/1223.htm",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     116.3265,
+     40.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Institute of Industry Intelligence and Systems Engineering",
+    "lead": "Xi Chen",
+    "university": "Zhejiang University",
+    "ror": "00a2xv884",
+    "city": "Hangzhou",
+    "country": "China",
+    "country_code": "CN",
+    "topics": "modelling and simulation; optimization; control",
+    "website": "https://person.zju.edu.cn/en/xichen"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.123,
+     30.264
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Process and Systems Engineering Centre (PROSYS)",
+    "lead": "Krist V. Gernaey",
+    "orcid": "0000-0002-0364-1773",
+    "university": "Technical University of Denmark",
+    "ror": "04qtj9h94",
+    "city": "Kongens Lyngby",
+    "country": "Denmark",
+    "country_code": "DK",
+    "topics": "modelling and simulation; bioprocesses; sustainability",
+    "website": "https://www.kt.dtu.dk/research/prosys",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.5214,
+     55.7856
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Process Systems Engineering",
+    "lead": "Iiro Harjunkoski",
+    "orcid": "0000-0003-0428-0751",
+    "university": "Aalto University",
+    "ror": "020hwjq30",
+    "city": "Espoo",
+    "country": "Finland",
+    "country_code": "FI",
+    "topics": "planning and scheduling; optimization; energy systems",
+    "website": "https://www.aalto.fi/en/department-of-chemical-and-metallurgical-engineering/process-systems-engineering",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.8301,
+     60.1841
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Process and Systems Engineering",
+    "lead": "Ron Zevenhoven; Henrik Saxén",
+    "orcid": "0000-0002-1031-5861; -",
+    "university": "Åbo Akademi University",
+    "ror": "029pk6x14",
+    "city": "Turku",
+    "country": "Finland",
+    "country_code": "FI",
+    "topics": "modelling and simulation; optimization; energy systems",
+    "website": "https://www.abo.fi/en/processs-and-systems-engineering-research-and-personnel/",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.28,
+     60.449
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "PRIMO (Processes, Reactors, Intensification, Membranes, Optimization), LRGP",
+    "lead": "Sabine Rode; Jean-François Portha",
+    "orcid": "-; 0000-0001-8698-8635",
+    "university": "University of Lorraine (CNRS)",
+    "ror": "04vfs2w97",
+    "city": "Nancy",
+    "country": "France",
+    "country_code": "FR",
+    "topics": "design and synthesis; modelling and simulation; optimization",
+    "website": "https://lrgp-nancy.cnrs.fr/axes-recherche/primo/",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.1844,
+     48.6921
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Process and Systems Engineering Department (PSI), Laboratoire de Génie Chimique",
+    "lead": "Laurent Montastruc",
+    "university": "University of Toulouse (Toulouse INP / CNRS)",
+    "ror": "01ahyrz84",
+    "city": "Toulouse",
+    "country": "France",
+    "country_code": "FR",
+    "topics": "modelling and simulation; optimization; design and synthesis",
+    "website": "https://lgc.cnrs.fr/en/recherche/psi/",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.444,
+     43.6045
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Institute of Process Systems Engineering",
+    "lead": "Mirko Skiborowski",
+    "orcid": "0000-0001-9694-963X",
+    "university": "Hamburg University of Technology",
+    "ror": "04bs1pb34",
+    "city": "Hamburg",
+    "country": "Germany",
+    "country_code": "DE",
+    "topics": "design and synthesis; optimization; modelling and simulation",
+    "website": "https://www.tuhh.de/psi/en/",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.969,
+     53.461
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Process Synthesis and Process Dynamics",
+    "lead": "Achim Kienle",
+    "university": "Max Planck Institute for Dynamics of Complex Technical Systems",
+    "ror": "030h7k016",
+    "city": "Magdeburg",
+    "country": "Germany",
+    "country_code": "DE",
+    "topics": "modelling and simulation; control; design and synthesis",
+    "website": "https://www.mpi-magdeburg.mpg.de/psd",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.64926,
+     52.1396
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Process Systems Engineering",
+    "lead": "Kai Sundmacher",
+    "orcid": "0000-0003-3251-0593",
+    "university": "Max Planck Institute for Dynamics of Complex Technical Systems",
+    "ror": "030h7k016",
+    "city": "Magdeburg",
+    "country": "Germany",
+    "country_code": "DE",
+    "topics": "design and synthesis; modelling and simulation; sustainability",
+    "website": "https://www.mpi-magdeburg.mpg.de/pse",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.64274,
+     52.1396
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Laboratory of Engineering Thermodynamics (LTD)",
+    "lead": "Fabian Jirasek",
+    "orcid": "0000-0002-2502-5701",
+    "university": "RPTU Kaiserslautern-Landau",
+    "ror": "01qrts582",
+    "city": "Kaiserslautern",
+    "country": "Germany",
+    "country_code": "DE",
+    "topics": "modelling and simulation; optimization; data and AI",
+    "website": "https://mv.rptu.de/en/dpts/ltd",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.7535,
+     49.424
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Chair of Fluid Process Engineering",
+    "lead": "Marcus Grünewald",
+    "orcid": "0000-0002-4007-8270",
+    "university": "Ruhr University Bochum",
+    "ror": "04tsk2644",
+    "city": "Bochum",
+    "country": "Germany",
+    "country_code": "DE",
+    "topics": "design and synthesis; modelling and simulation; energy systems",
+    "website": "https://fluidvt.ruhr-uni-bochum.de/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.261,
+     51.445
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Process Systems Engineering (AVT.SVT)",
+    "lead": "Alexander Mitsos",
+    "orcid": "0000-0003-0335-6566",
+    "university": "RWTH Aachen University",
+    "ror": "04xfq0f34",
+    "city": "Aachen",
+    "country": "Germany",
+    "country_code": "DE",
+    "topics": "optimization; modelling and simulation; energy systems",
+    "website": "https://www.avt.rwth-aachen.de/cms/avt/forschung/~ioaf/systemverfahrenstechnik/?lidx=1",
+    "github": "https://github.com/rwth-avt-svt",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.047,
+     50.7823
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Laboratory of Chemical Process Engineering",
+    "lead": "Jakob Burger",
+    "orcid": "0000-0002-9376-9438",
+    "university": "Technical University of Munich",
+    "ror": "02kkvpp62",
+    "city": "Straubing",
+    "country": "Germany",
+    "country_code": "DE",
+    "topics": "modelling and simulation; design and synthesis",
+    "website": "https://ctv.cs.tum.de/en/",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.57694,
+     48.8817
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Machine Learning for Sustainable Processes and Materials (GrimmLab)",
+    "lead": "Dominik Grimm",
+    "orcid": "0000-0003-2085-4591",
+    "university": "Technical University of Munich",
+    "ror": "02kkvpp62",
+    "city": "Straubing",
+    "country": "Germany",
+    "country_code": "DE",
+    "topics": "data and AI; bioprocesses",
+    "website": "https://mlp.cs.tum.de/en/",
+    "github": "https://github.com/grimmlab",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.57086,
+     48.8817
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Process Dynamics and Operations (dbta)",
+    "lead": "Christian Hoffmann (acting)",
+    "orcid": "0000-0002-6709-9987",
+    "university": "TU Berlin",
+    "ror": "03v4gjf40",
+    "city": "Berlin",
+    "country": "Germany",
+    "country_code": "DE",
+    "topics": "modelling and simulation; design and synthesis; optimization",
+    "website": "https://www.tu.berlin/en/dbta",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.3269,
+     52.5125
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Process Automation Systems",
+    "lead": "Sergio Lucia",
+    "orcid": "0000-0002-3347-5593",
+    "university": "TU Dortmund University",
+    "ror": "01k97gp34",
+    "city": "Dortmund",
+    "country": "Germany",
+    "country_code": "DE",
+    "topics": "control; optimization; data and AI",
+    "website": "https://pas.bci.tu-dortmund.de/",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.4133,
+     51.4926
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Process Systems Engineering Group",
+    "lead": "Leon Urbas",
+    "orcid": "0000-0001-5165-4459",
+    "university": "TU Dresden",
+    "ror": "042aqky30",
+    "city": "Dresden",
+    "country": "Germany",
+    "country_code": "DE",
+    "topics": "modelling and simulation; control; design and synthesis",
+    "website": "https://tu-dresden.de/ing/maschinenwesen/ifvu/svt?set_language=en",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.727,
+     51.0282
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Process Design Unit (IPSEN)",
+    "lead": "Antonis Kokossis",
+    "orcid": "0000-0002-8074-2818",
+    "university": "National Technical University of Athens",
+    "ror": "03cx6bg69",
+    "city": "Athens",
+    "country": "Greece",
+    "country_code": "GR",
+    "topics": "design and synthesis; optimization; sustainability",
+    "website": "https://ipsen.ntua.gr/",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.78554,
+     37.978
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Unit of Process Control and Informatics",
+    "lead": "Haralambos Sarimveis",
+    "university": "National Technical University of Athens",
+    "ror": "03cx6bg69",
+    "city": "Athens",
+    "country": "Greece",
+    "country_code": "GR",
+    "topics": "control; data and AI; modelling and simulation",
+    "website": "https://www.chemeng.ntua.gr/labs/control_lab/",
+    "github": "https://github.com/ntua-unit-of-control-and-informatics",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.78046,
+     37.978
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Environmental and Process Engineering Research Group",
+    "lead": "András József Tóth",
+    "university": "Budapest University of Technology and Economics",
+    "ror": "02w42ss30",
+    "city": "Budapest",
+    "country": "Hungary",
+    "country_code": "HU",
+    "topics": "design and synthesis; modelling and simulation; sustainability",
+    "website": "https://kkft.bme.hu/en/research",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.056,
+     47.4816
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Complex Systems Monitoring Research Group (AbonyiLab)",
+    "lead": "János Abonyi",
+    "university": "University of Pannonia",
+    "ror": "03y5egs41",
+    "city": "Veszprém",
+    "country": "Hungary",
+    "country_code": "HU",
+    "topics": "data and AI; modelling and simulation; sustainability",
+    "website": "https://www.abonyilab.com/",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.908,
+     47.088
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Process Systems Engineering Group",
+    "lead": "Mani Bhushan; Ravindra D. Gudi; Sachin C. Patwardhan; Sandip Roy; Sharad Bhartiya; Sujit S. Jogwar; Yogendra Shastri",
+    "orcid": "-; 0000-0002-1655-3887; -; -; 0000-0002-2856-695X; 0000-0002-7641-4635; -",
+    "university": "Indian Institute of Technology Bombay",
+    "ror": "02qyf5152",
+    "city": "Mumbai",
+    "country": "India",
+    "country_code": "IN",
+    "topics": "control; optimization; modelling and simulation",
+    "website": "https://www.che.iitb.ac.in/basic-page/process-systems-engineering",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9133,
+     19.1334
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Computational Analytics & Process Sustainability (CAPS) Lab",
+    "lead": "Hariprasad Kodamana",
+    "orcid": "0000-0003-3166-2712",
+    "university": "Indian Institute of Technology Delhi",
+    "ror": "049tgcd06",
+    "city": "New Delhi",
+    "country": "India",
+    "country_code": "IN",
+    "topics": "control; data and AI; optimization",
+    "website": "https://profile.iitd.ac.in/~kodamana/",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     77.1926,
+     28.545
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "PSE-Lab - Process Systems Engineering Laboratory",
+    "lead": "Davide Manca",
+    "orcid": "0000-0003-2055-9752",
+    "university": "Polytechnic University of Milan",
+    "ror": "01nffqt88",
+    "city": "Milan",
+    "country": "Italy",
+    "country_code": "IT",
+    "topics": "modelling and simulation; optimization; control",
+    "website": "https://pselab.chem.polimi.it/",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.23015,
+     45.4781
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "SuPER - Sustainable Process Engineering Research Team",
+    "lead": "Flavio Manenti; Carlo Pirola",
+    "orcid": "0000-0002-3305-8044; 0000-0002-7013-5424",
+    "university": "Polytechnic University of Milan and University of Milan",
+    "ror": "01nffqt88; 00wjc7c48",
+    "city": "Milan",
+    "country": "Italy",
+    "country_code": "IT",
+    "topics": "modelling and simulation; design and synthesis; sustainability",
+    "website": "https://super.chem.polimi.it/",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.22445,
+     45.4781
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "CAPE-Lab - Computer-Aided Process Engineering Laboratory",
+    "lead": "Fabrizio Bezzo; Massimiliano Barolo",
+    "orcid": "0000-0003-1561-0584; 0000-0002-8125-5704",
+    "university": "University of Padua",
+    "ror": "00240q980",
+    "city": "Padua",
+    "country": "Italy",
+    "country_code": "IT",
+    "topics": "modelling and simulation; data and AI; sustainability",
+    "website": "https://research.dii.unipd.it/capelab/",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.8944,
+     45.4094
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Chemical Process Control Laboratory (CPCLab)",
+    "lead": "Gabriele Pannocchia",
+    "orcid": "0000-0002-5578-344X",
+    "university": "University of Pisa",
+    "ror": "03ad39j10",
+    "city": "Pisa",
+    "country": "Italy",
+    "country_code": "IT",
+    "topics": "control; optimization; modelling and simulation",
+    "website": "https://people.unipi.it/gabriele_pannocchia/",
+    "github": "https://github.com/CPCLAB-UNIPI",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.3898,
+     43.721
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Human Systems Laboratory (Kano Lab)",
+    "lead": "Manabu Kano",
+    "orcid": "0000-0002-2325-1043",
+    "university": "Kyoto University",
+    "ror": "02kpeqv85",
+    "city": "Kyoto",
+    "country": "Japan",
+    "country_code": "JP",
+    "topics": "data and AI; control; modelling and simulation",
+    "website": "http://human.sys.i.kyoto-u.ac.jp/",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     135.7808,
+     35.0263
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Sugiyama-Badr Laboratory",
+    "lead": "Hirokazu Sugiyama; Sara Badr",
+    "orcid": "0000-0002-3067-030X; 0000-0003-4233-1353",
+    "university": "University of Tokyo",
+    "ror": "057zh3y96",
+    "city": "Tokyo",
+    "country": "Japan",
+    "country_code": "JP",
+    "topics": "design and synthesis; modelling and simulation; bioprocesses",
+    "website": "https://pse.t.u-tokyo.ac.jp/index_eng.html",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.762,
+     35.7138
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Process Systems Engineering Centre (PROSPECT)",
+    "lead": "Zarina Ab Muis",
+    "university": "Universiti Teknologi Malaysia",
+    "ror": "026w31v75",
+    "city": "Johor Bahru",
+    "country": "Malaysia",
+    "country_code": "MY",
+    "topics": "design and synthesis; energy systems; sustainability",
+    "website": "https://research.utm.my/prospect/",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.638,
+     1.5595
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Process Systems Engineering Lab (PSE-UACH)",
+    "lead": "Javier Tovar-Facio",
+    "orcid": "0000-0001-8247-3802",
+    "university": "Autonomous University of Chihuahua",
+    "ror": "04mrrw205",
+    "city": "Chihuahua",
+    "country": "Mexico",
+    "country_code": "MX",
+    "topics": "optimization; energy systems; sustainability",
+    "website": "https://sites.google.com/view/pse-uach/home",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.0889,
+     28.6353
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "AI for Bioscience (Weber), Delft Bioinformatics Lab",
+    "lead": "Jana M. Weber",
+    "orcid": "0000-0002-2867-0087",
+    "university": "Delft University of Technology",
+    "ror": "02e2c7k09",
+    "city": "Delft",
+    "country": "Netherlands",
+    "country_code": "NL",
+    "topics": "data and AI; bioprocesses; sustainability",
+    "website": "https://www.tudelft.nl/ewi/over-de-faculteit/afdelingen/intelligent-systems/pattern-recognition-bioinformatics/the-delft-bioinformatics-lab/people/jana-m-weber",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.3735,
+     51.999
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Kiss Group (PSE Section)",
+    "lead": "Anton A. Kiss",
+    "university": "Delft University of Technology",
+    "ror": "02e2c7k09",
+    "city": "Delft",
+    "country": "Netherlands",
+    "country_code": "NL",
+    "topics": "design and synthesis; modelling and simulation; control",
+    "website": "https://www.tudelft.nl/tnw/over-faculteit/afdelingen/chemical-engineering/principal-investigators/tony-kiss",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.38125,
+     51.99
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Low Carbon Systems and Technologies (Ramírez Ramírez, PSE Section)",
+    "lead": "Andrea Ramírez Ramírez",
+    "university": "Delft University of Technology",
+    "ror": "02e2c7k09",
+    "city": "Delft",
+    "country": "Netherlands",
+    "country_code": "NL",
+    "topics": "sustainability; energy systems",
+    "website": "https://www.tudelft.nl/tnw/over-faculteit/afdelingen/chemical-engineering/principal-investigators/andrea-ramirez-ramirez",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.379,
+     51.9919
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Process Intelligence Research",
+    "lead": "Artur M. Schweidtmann",
+    "orcid": "0000-0001-8885-6847",
+    "university": "Delft University of Technology",
+    "ror": "02e2c7k09",
+    "city": "Delft",
+    "country": "Netherlands",
+    "country_code": "NL",
+    "topics": "agentic AI; data and AI; design and synthesis; optimization",
+    "website": "https://www.pi-research.org/",
+    "github": "https://github.com/process-intelligence-research",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.37537,
+     51.99118
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Process Systems Engineering Section",
+    "lead": "Anton A. Kiss; Andrea Ramírez Ramírez; Ana Somoza-Tornos",
+    "orcid": "-; -; 0000-0002-4715-204X",
+    "university": "Delft University of Technology",
+    "ror": "02e2c7k09",
+    "city": "Delft",
+    "country": "Netherlands",
+    "country_code": "NL",
+    "topics": "design and synthesis; modelling and simulation; sustainability",
+    "website": "https://www.tudelft.nl/en/faculty-of-applied-sciences/about-faculty/departments/chemical-engineering/about-the-department/process-systems-engineering",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.37537,
+     51.98882
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Somoza-Tornos Group (PSE Section)",
+    "lead": "Ana Somoza-Tornos",
+    "orcid": "0000-0002-4715-204X",
+    "university": "Delft University of Technology",
+    "ror": "02e2c7k09",
+    "city": "Delft",
+    "country": "Netherlands",
+    "country_code": "NL",
+    "topics": "sustainability; optimization; design and synthesis",
+    "website": "https://www.tudelft.nl/tnw/over-faculteit/afdelingen/chemical-engineering/principal-investigators/ana-somoza-tornos",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.379,
+     51.9881
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Smart Process Operations and Control Lab (SPROC)",
+    "lead": "Leyla Özkan",
+    "university": "Eindhoven University of Technology",
+    "ror": "02c2kyt77",
+    "city": "Eindhoven",
+    "country": "Netherlands",
+    "country_code": "NL",
+    "topics": "control; modelling and simulation; optimization",
+    "website": "https://www.tue.nl/en/research/research-groups/control-systems/smart-process-operations-and-control-lab",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.4907,
+     51.4484
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Process Systems Engineering (Sustainable Process Technology)",
+    "lead": "Edwin Zondervan",
+    "university": "University of Twente",
+    "ror": "006hf6230",
+    "city": "Enschede",
+    "country": "Netherlands",
+    "country_code": "NL",
+    "topics": "design and synthesis; optimization; energy systems",
+    "website": "https://people.utwente.nl/e.zondervan",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.8557,
+     52.2393
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Ahuora Centre for Smart Energy Systems",
+    "lead": "Michael Walmsley",
+    "orcid": "0000-0002-9049-5080",
+    "university": "University of Waikato",
+    "ror": "013fsnh78",
+    "city": "Hamilton",
+    "country": "New Zealand",
+    "country_code": "NZ",
+    "topics": "energy systems; design and synthesis; modelling and simulation",
+    "website": "https://www.waikato.ac.nz/research/institutes-centres-entities/centres/ahuora-centre-for-smart-energy-systems/",
+    "github": "https://github.com/waikato-ahuora-smart-energy-systems",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     175.318,
+     -37.787
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Process Systems Engineering",
+    "lead": "Johannes Jäschke; Sigurd Skogestad",
+    "orcid": "0000-0003-2021-4279; 0000-0001-6187-8261",
+    "university": "Norwegian University of Science and Technology",
+    "ror": "05xg72x27",
+    "city": "Trondheim",
+    "country": "Norway",
+    "country_code": "NO",
+    "topics": "control; optimization; modelling and simulation",
+    "website": "https://www.ntnu.edu/chemeng/research/pse",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.402,
+     63.418
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Process Systems Engineering research (Tan and Aviso)",
+    "lead": "Raymond R. Tan; Kathleen B. Aviso",
+    "university": "De La Salle University",
+    "ror": "04xftk194",
+    "city": "Manila",
+    "country": "Philippines",
+    "country_code": "PH",
+    "topics": "optimization; design and synthesis; sustainability",
+    "website": "https://www.dlsu.edu.ph/?p=93708"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.9932,
+     14.5648
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Process Systems Engineering Group, LEPABE",
+    "lead": "Fernando Gomes Martins",
+    "university": "University of Porto",
+    "ror": "043pwc612",
+    "city": "Porto",
+    "country": "Portugal",
+    "country_code": "PT",
+    "topics": "modelling and simulation; optimization; data and AI",
+    "website": "https://lepabe.fe.up.pt/process-systems-engineering.html",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.598,
+     41.178
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Process Systems Engineering research (Al-Mohannadi)",
+    "lead": "Dhabia Al-Mohannadi",
+    "orcid": "0000-0001-8165-5225",
+    "university": "Hamad Bin Khalifa University",
+    "ror": "03eyq4y97",
+    "city": "Doha",
+    "country": "Qatar",
+    "country_code": "QA",
+    "topics": "design and synthesis; optimization; sustainability",
+    "website": "https://www.hbku.edu.qa/en/staff/dhabia-al-mohannadi",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.435,
+     25.315
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Computer Aided Process Engineering Research Centre (CAPERC)",
+    "lead": "Vasile-Mircea Cristea",
+    "orcid": "0000-0001-9557-1970",
+    "university": "Babeș-Bolyai University",
+    "ror": "02rmd1t30",
+    "city": "Cluj-Napoca",
+    "country": "Romania",
+    "country_code": "RO",
+    "topics": "modelling and simulation; control; energy systems",
+    "website": "https://www.chem.ubbcluj.ro/romana/ANEX/inginerie/centre/ccdicac/ccdicac_2020_eng.html",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.587,
+     46.775
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Process Systems Engineering research (Karimi)",
+    "lead": "Iftekhar A. Karimi",
+    "orcid": "0000-0001-7122-0578",
+    "university": "National University of Singapore",
+    "ror": "01tgyzw49",
+    "city": "Singapore",
+    "country": "Singapore",
+    "country_code": "SG",
+    "topics": "optimization; planning and scheduling; energy systems",
+    "website": "https://cde.nus.edu.sg/chbe/staff/karimi-iftekhar-abubakar/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.7736,
+     1.2996
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Wu Research Group",
+    "lead": "Zhe Wu",
+    "university": "National University of Singapore",
+    "ror": "01tgyzw49",
+    "city": "Singapore",
+    "country": "Singapore",
+    "country_code": "SG",
+    "topics": "control; data and AI; optimization",
+    "website": "https://blog.nus.edu.sg/wulab/",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.7696,
+     1.2996
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Institute of Information Engineering, Automation, and Mathematics",
+    "lead": "Miroslav Fikar",
+    "orcid": "0000-0003-0042-4607",
+    "university": "Slovak University of Technology in Bratislava",
+    "ror": "0561ghm58",
+    "city": "Bratislava",
+    "country": "Slovakia",
+    "country_code": "SK",
+    "topics": "control; optimization; modelling and simulation",
+    "website": "https://www.uiam.sk/",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.115,
+     48.153
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Laboratory for Process Systems Engineering and Sustainable Development",
+    "lead": "Zdravko Kravanja",
+    "orcid": "0000-0003-1374-233X",
+    "university": "University of Maribor",
+    "ror": "01d5jce07",
+    "city": "Maribor",
+    "country": "Slovenia",
+    "country_code": "SI",
+    "topics": "design and synthesis; optimization; sustainability",
+    "website": "https://www.fkkt.um.si/en/laboratories/laboratory-for-process-systems-engineering-and-sustainable-development/research-activity/",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.64,
+     46.56
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Machine Learning Research Group",
+    "lead": "Tobi Louw",
+    "university": "Stellenbosch University",
+    "ror": "05bk57929",
+    "city": "Stellenbosch",
+    "country": "South Africa",
+    "country_code": "ZA",
+    "topics": "data and AI; modelling and simulation; control",
+    "website": "https://www.su.ac.za/en/node/18706"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.866,
+     -33.928
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Process Modelling and Optimisation Group",
+    "lead": "Adeniyi Isafiade",
+    "orcid": "0000-0002-6918-312X",
+    "university": "University of Cape Town",
+    "ror": "03p74gp79",
+    "city": "Cape Town",
+    "country": "South Africa",
+    "country_code": "ZA",
+    "topics": "modelling and simulation; optimization; design and synthesis",
+    "website": "https://ebe.uct.ac.za/department-chemical-engineering/research/process-modelling-and-optimisation",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.4612,
+     -33.9577
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Smart Process Engineering Laboratory (SPEL)",
+    "lead": "Seongmin Heo",
+    "orcid": "0000-0003-4658-2141",
+    "university": "KAIST",
+    "ror": "05apxxy63",
+    "city": "Daejeon",
+    "country": "South Korea",
+    "country_code": "KR",
+    "topics": "optimization; control; data and AI",
+    "website": "https://spel.kaist.ac.kr/",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.3604,
+     36.3721
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Energy Process Engineering Laboratory (EPEL)",
+    "lead": "Jong Min Lee",
+    "university": "Seoul National University",
+    "ror": "04h9pn542",
+    "city": "Seoul",
+    "country": "South Korea",
+    "country_code": "KR",
+    "topics": "control; data and AI; design and synthesis",
+    "website": "https://epel.snu.ac.kr/",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.95,
+     37.457
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Sustainable Process Engineering & Intelligence Design Lab (SPEID)",
+    "lead": "Junghwan Kim",
+    "university": "Yonsei University",
+    "ror": "01wjejq96",
+    "city": "Seoul",
+    "country": "South Korea",
+    "country_code": "KR",
+    "topics": "data and AI; design and synthesis; energy systems",
+    "website": "https://speid.yonsei.ac.kr/main/main.html",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.9386,
+     37.5658
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "CEPIMA - Center for Process and Environmental Engineering",
+    "lead": "Moisès Graells",
+    "orcid": "0000-0002-0553-2191",
+    "university": "Polytechnic University of Catalonia",
+    "ror": "03mb6wj31",
+    "city": "Barcelona",
+    "country": "Spain",
+    "country_code": "ES",
+    "topics": "optimization; planning and scheduling; sustainability",
+    "website": "https://cepima.upc.edu/",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.2219,
+     41.4136
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "COnCEPT - Computer Optimization of Chemical Engineering Processes and Technologies",
+    "lead": "José Antonio Caballero",
+    "orcid": "0000-0001-6470-2907",
+    "university": "University of Alicante",
+    "ror": "05t8bcz72",
+    "city": "Alicante",
+    "country": "Spain",
+    "country_code": "ES",
+    "topics": "design and synthesis; optimization; energy systems",
+    "website": "https://web.ua.es/en/concept/",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.5143,
+     38.3852
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "PSEM3 - Process Systems Engineering Lab",
+    "lead": "Mariano Martín",
+    "university": "University of Salamanca",
+    "ror": "02f40zc51",
+    "city": "Salamanca",
+    "country": "Spain",
+    "country_code": "ES",
+    "topics": "design and synthesis; optimization; sustainability",
+    "website": "https://diarium.usal.es/marianom3/",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.667,
+     40.961
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Process Control and Supervision Group (CSP)",
+    "lead": "Gloria Gutiérrez Rodríguez",
+    "university": "University of Valladolid",
+    "ror": "01fvbaw18",
+    "city": "Valladolid",
+    "country": "Spain",
+    "country_code": "ES",
+    "topics": "control; modelling and simulation; optimization",
+    "website": "https://csp.blogs.uva.es/en/",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -4.7245,
+     41.6523
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Industrial Process and Energy Systems Engineering (IPESE)",
+    "lead": "François Maréchal",
+    "university": "EPFL",
+    "ror": "02s376052",
+    "city": "Sion",
+    "country": "Switzerland",
+    "country_code": "CH",
+    "topics": "energy systems; optimization; design and synthesis",
+    "website": "https://www.epfl.ch/labs/ipese/",
+    "github": "https://github.com/IPESE",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.3606,
+     46.2276
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Energy and Process Systems Engineering (EPSE)",
+    "lead": "André Bardow",
+    "orcid": "0000-0002-3831-0691",
+    "university": "ETH Zurich",
+    "ror": "05a28rw58",
+    "city": "Zurich",
+    "country": "Switzerland",
+    "country_code": "CH",
+    "topics": "energy systems; design and synthesis; sustainability",
+    "website": "https://epse.ethz.ch/",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.5486,
+     47.3779
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Sustainable Process Systems Engineering Lab (SUPERLab)",
+    "lead": "Gonzalo Guillén Gosálbez",
+    "orcid": "0000-0001-6074-8473",
+    "university": "ETH Zurich",
+    "ror": "05a28rw58",
+    "city": "Zurich",
+    "country": "Switzerland",
+    "country_code": "CH",
+    "topics": "sustainability; optimization; modelling and simulation",
+    "website": "https://superlab.ethz.ch/",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.5072,
+     47.4085
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Process Systems Engineering Laboratory (NTUPSE)",
+    "lead": "Cheng-Liang Chen; Jeffrey D. Ward; Bor-Yih Yu; I-Lung Chien",
+    "orcid": "-; -; 0000-0002-5627-1200; -",
+    "university": "National Taiwan University",
+    "ror": "05bqach95",
+    "city": "Taipei",
+    "country": "Taiwan",
+    "country_code": "TW",
+    "topics": "design and synthesis; control; optimization",
+    "website": "https://pse.che.ntu.edu.tw/",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5405,
+     25.0174
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Process Systems Engineering research (Elkamel)",
+    "lead": "Ali Elkamel",
+    "university": "Khalifa University",
+    "ror": "05hffr360",
+    "city": "Abu Dhabi",
+    "country": "United Arab Emirates",
+    "country_code": "AE",
+    "topics": "optimization; planning and scheduling; energy systems",
+    "website": "https://www.ku.ac.ae/college-people/ali-elkamel",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.3953,
+     24.4472
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Computational Optimisation Group",
+    "lead": "Ruth Misener; Panos Parpas; Calvin Tsay",
+    "orcid": "0000-0001-5612-5417; 0000-0002-2817-2301; -",
+    "university": "Imperial College London",
+    "ror": "041kmwe10",
+    "city": "London",
+    "country": "United Kingdom",
+    "country_code": "GB",
+    "topics": "optimization; data and AI",
+    "website": "https://optimisation.doc.ic.ac.uk/",
+    "github": "https://github.com/cog-imperial",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.17169,
+     51.4988
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Optimisation and Machine Learning for Process Systems Engineering Group (OptiML PSE)",
+    "lead": "Antonio del Rio-Chanona",
+    "university": "Imperial College London",
+    "ror": "041kmwe10",
+    "city": "London",
+    "country": "United Kingdom",
+    "country_code": "GB",
+    "topics": "optimization; data and AI; bioprocesses",
+    "website": "https://www.imperial.ac.uk/optimisation-and-machine-learning-for-process-engineering/",
+    "github": "https://github.com/OptiMaL-PSE-Lab",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.17651,
+     51.50053
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Sargent Centre for Process Systems Engineering",
+    "lead": "Claire Adjiman",
+    "university": "Imperial College London and University College London",
+    "ror": "041kmwe10; 02jx3x895",
+    "city": "London",
+    "country": "United Kingdom",
+    "country_code": "GB",
+    "topics": "modelling and simulation; optimization; design and synthesis",
+    "website": "https://www.imperial.ac.uk/process-systems-engineering/",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.17651,
+     51.49707
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Computational Modelling Group (CoMo)",
+    "lead": "Markus Kraft",
+    "orcid": "0000-0002-4293-8924",
+    "university": "University of Cambridge",
+    "ror": "013meh722",
+    "city": "Cambridge",
+    "country": "United Kingdom",
+    "country_code": "GB",
+    "topics": "modelling and simulation; data and AI; sustainability",
+    "website": "https://como.ceb.cam.ac.uk/",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.09026,
+     52.2094
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Sustainable Reaction Engineering Group",
+    "lead": "Alexei Lapkin",
+    "orcid": "0000-0001-7621-0889",
+    "university": "University of Cambridge",
+    "ror": "013meh722",
+    "city": "Cambridge",
+    "country": "United Kingdom",
+    "country_code": "GB",
+    "topics": "data and AI; sustainability; design and synthesis",
+    "website": "https://www.ceb.cam.ac.uk/about/meet-our-academics/professor-alexei-lapkin/",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.08374,
+     52.2094
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Process Integration (Centre for Process Integration)",
+    "lead": "Robin Smith",
+    "university": "University of Manchester",
+    "ror": "027m9bs27",
+    "city": "Manchester",
+    "country": "United Kingdom",
+    "country_code": "GB",
+    "topics": "design and synthesis; optimization; energy systems",
+    "website": "https://www.se.manchester.ac.uk/research/process-integration/",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -2.2339,
+     53.4668
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Process and Energy Systems Engineering Research Group",
+    "lead": "Meihong Wang",
+    "university": "University of Sheffield",
+    "ror": "05krs5044",
+    "city": "Sheffield",
+    "country": "United Kingdom",
+    "country_code": "GB",
+    "topics": "modelling and simulation; control; energy systems",
+    "website": "https://sheffield.ac.uk/cmbe/people/cbe-academic-staff/meihong-wang",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.4884,
+     53.3814
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Information and Process Systems Engineering",
+    "lead": "Franjo Cecelja; Tao Chen",
+    "university": "University of Surrey",
+    "ror": "00ks66431",
+    "city": "Guildford",
+    "country": "United Kingdom",
+    "country_code": "GB",
+    "topics": "modelling and simulation; optimization; data and AI",
+    "website": "https://www.surrey.ac.uk/school-chemistry-and-chemical-engineering/research/information-and-process-systems-engineering",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.5895,
+     51.243
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "PRISM (Process Research and Intelligent Systems Modeling)",
+    "lead": "John D. Hedengren",
+    "orcid": "0000-0002-5535-5277",
+    "university": "Brigham Young University",
+    "ror": "047rhhm47",
+    "city": "Provo",
+    "country": "United States",
+    "country_code": "US",
+    "topics": "control; optimization; data and AI",
+    "website": "https://apm.byu.edu/prism",
+    "github": "https://github.com/BYU-PRISM"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.648,
+     40.247
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Center for Advanced Process Decision-making (CAPD)",
+    "lead": "Lorenz Biegler; David C. Miller",
+    "orcid": "0000-0003-3875-4441; -",
+    "university": "Carnegie Mellon University",
+    "ror": "05x2bcf33",
+    "city": "Pittsburgh",
+    "country": "United States",
+    "country_code": "US",
+    "topics": "optimization; design and synthesis; planning and scheduling",
+    "website": "https://capd.cheme.cmu.edu/",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.94097,
+     40.4433
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Grossmann Research Group",
+    "lead": "Ignacio Grossmann",
+    "university": "Carnegie Mellon University",
+    "ror": "05x2bcf33",
+    "city": "Pittsburgh",
+    "country": "United States",
+    "country_code": "US",
+    "topics": "optimization; design and synthesis; planning and scheduling",
+    "website": "https://egon.cheme.cmu.edu/",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.94623,
+     40.4433
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Complex Resilient Intelligent Systems (CRIS) Lab",
+    "lead": "Venkat Venkatasubramanian",
+    "orcid": "0000-0002-4923-0582",
+    "university": "Columbia University",
+    "ror": "00hj8s172",
+    "city": "New York",
+    "country": "United States",
+    "country_code": "US",
+    "topics": "data and AI; safety; design and synthesis",
+    "website": "https://cris.cheme.columbia.edu/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -73.96,
+     40.809
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "PEESE (Process-Energy-Environmental Systems Engineering)",
+    "lead": "Fengqi You",
+    "orcid": "0000-0001-9609-4299",
+    "university": "Cornell University",
+    "ror": "05bnh6r87",
+    "city": "Ithaca",
+    "country": "United States",
+    "country_code": "US",
+    "topics": "optimization; data and AI; sustainability",
+    "website": "https://www.peese.org/",
+    "github": "https://github.com/PEESEgroup",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -76.4735,
+     42.4534
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Data-Driven Process Systems Engineering Lab (DDPSE)",
+    "lead": "Fani Boukouvala",
+    "orcid": "0000-0002-0584-1517",
+    "university": "Georgia Institute of Technology",
+    "ror": "01zkghx44",
+    "city": "Atlanta",
+    "country": "United States",
+    "country_code": "US",
+    "topics": "data and AI; optimization; modelling and simulation",
+    "website": "https://ddpse.github.io/",
+    "github": "https://github.com/DDPSE",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.3963,
+     33.7756
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Braatz Group",
+    "lead": "Richard D. Braatz",
+    "orcid": "0000-0003-4304-3484",
+    "university": "Massachusetts Institute of Technology",
+    "ror": "042nb2s44",
+    "city": "Cambridge",
+    "country": "United States",
+    "country_code": "US",
+    "topics": "control; modelling and simulation; bioprocesses",
+    "website": "https://web.mit.edu/braatzgroup/index.html",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -71.09149,
+     42.3601
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Process Systems Engineering Laboratory (PSEL)",
+    "lead": "Paul I. Barton",
+    "university": "Massachusetts Institute of Technology",
+    "ror": "042nb2s44",
+    "city": "Cambridge",
+    "country": "United States",
+    "country_code": "US",
+    "topics": "modelling and simulation; optimization; design and synthesis",
+    "website": "https://yoric.mit.edu/",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -71.09691,
+     42.3601
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Maravelias Research Group",
+    "lead": "Christos Maravelias",
+    "orcid": "0000-0002-4929-1748",
+    "university": "Princeton University",
+    "ror": "00hx57361",
+    "city": "Princeton",
+    "country": "United States",
+    "country_code": "US",
+    "topics": "planning and scheduling; design and synthesis; energy systems",
+    "website": "https://acee.princeton.edu/directory/christos-maravelias/",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -74.6551,
+     40.3431
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "CryPTSys (Crystallization and Particle Technology Systems Engineering)",
+    "lead": "Zoltan K. Nagy",
+    "university": "Purdue University",
+    "ror": "02dqehb95",
+    "city": "West Lafayette",
+    "country": "United States",
+    "country_code": "US",
+    "topics": "control; modelling and simulation; design and synthesis",
+    "website": "https://engineering.purdue.edu/CryPTSys/",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -86.91857,
+     40.4237
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Li Group",
+    "lead": "Can Li",
+    "university": "Purdue University",
+    "ror": "02dqehb95",
+    "city": "West Lafayette",
+    "country": "United States",
+    "country_code": "US",
+    "topics": "optimization; data and AI; energy systems",
+    "website": "https://canli1.github.io/",
+    "github": "https://github.com/li-group",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -86.92251,
+     40.42543
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "SECQUOIA",
+    "lead": "David E. Bernal Neira",
+    "orcid": "0000-0002-8308-5016",
+    "university": "Purdue University",
+    "ror": "02dqehb95",
+    "city": "West Lafayette",
+    "country": "United States",
+    "country_code": "US",
+    "topics": "optimization; design and synthesis",
+    "website": "https://secquoia.github.io/",
+    "github": "https://github.com/SECQUOIA",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -86.92251,
+     40.42197
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Multi-parametric Optimization & Control Group",
+    "lead": "Efstratios N. Pistikopoulos",
+    "university": "Texas A&M University",
+    "ror": "01f5ytq51",
+    "city": "College Station",
+    "country": "United States",
+    "country_code": "US",
+    "topics": "optimization; control; energy systems",
+    "website": "https://parametric.tamu.edu/",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -96.33418,
+     30.6187
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Process Integration and Systems Optimization Group",
+    "lead": "Mahmoud El-Halwagi",
+    "orcid": "0000-0002-0020-2281",
+    "university": "Texas A&M University",
+    "ror": "01f5ytq51",
+    "city": "College Station",
+    "country": "United States",
+    "country_code": "US",
+    "topics": "design and synthesis; optimization; sustainability",
+    "website": "https://chenelhalwagi.engr.tamu.edu/",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -96.33882,
+     30.6187
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Mesbah Lab",
+    "lead": "Ali Mesbah",
+    "orcid": "0000-0002-1700-0600",
+    "university": "University of California, Berkeley",
+    "ror": "01an7q238",
+    "city": "Berkeley",
+    "country": "United States",
+    "country_code": "US",
+    "topics": "control; data and AI",
+    "website": "https://www.mesbahlab.com/",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.2585,
+     37.8719
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Christofides Research Group",
+    "lead": "Panagiotis D. Christofides",
+    "university": "University of California, Los Angeles",
+    "ror": "046rm7j60",
+    "city": "Los Angeles",
+    "country": "United States",
+    "country_code": "US",
+    "topics": "control; modelling and simulation; data and AI",
+    "website": "http://pdclab.seas.ucla.edu/pchristo/",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.4452,
+     34.0689
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Process Systems and Operations Research Laboratory (PSORLab)",
+    "lead": "Matthew D. Stuber",
+    "orcid": "0000-0001-8435-9552",
+    "university": "University of Connecticut",
+    "ror": "02der9h97",
+    "city": "Storrs",
+    "country": "United States",
+    "country_code": "US",
+    "topics": "optimization; modelling and simulation; design and synthesis",
+    "website": "https://psor.uconn.edu/",
+    "github": "https://github.com/PSORLab",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -72.254,
+     41.8077
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "ProOptiMA Lab (Process Optimization, Modeling and Analysis Laboratory)",
+    "lead": "Marianthi Ierapetritou",
+    "orcid": "0000-0002-1758-9777",
+    "university": "University of Delaware",
+    "ror": "01sbq1a82",
+    "city": "Newark",
+    "country": "United States",
+    "country_code": "US",
+    "topics": "modelling and simulation; optimization; bioprocesses",
+    "website": "https://www.mierapetritou.com/",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -75.7506,
+     39.678
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Guest Research Group (Quantitative Sustainable Design)",
+    "lead": "Jeremy Guest",
+    "orcid": "0000-0003-2489-2579",
+    "university": "University of Illinois Urbana-Champaign",
+    "ror": "047426m28",
+    "city": "Urbana",
+    "country": "United States",
+    "country_code": "US",
+    "topics": "sustainability; design and synthesis; bioprocesses",
+    "website": "http://engineeringforsustainability.com/",
+    "github": "https://github.com/QSD-Group",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -88.2272,
+     40.102
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Daoutidis Research Group",
+    "lead": "Prodromos Daoutidis",
+    "university": "University of Minnesota",
+    "ror": "017zqws13",
+    "city": "Minneapolis",
+    "country": "United States",
+    "country_code": "US",
+    "topics": "control; optimization; energy systems",
+    "website": "https://daoutidis.cems.umn.edu/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -93.23017,
+     44.9745
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Decision Discovery and Optimization Lab (Zhang Group)",
+    "lead": "Qi Zhang",
+    "university": "University of Minnesota",
+    "ror": "017zqws13",
+    "city": "Minneapolis",
+    "country": "United States",
+    "country_code": "US",
+    "topics": "optimization; planning and scheduling; energy systems",
+    "website": "https://qizh.cems.umn.edu/",
+    "github": "https://github.com/ddolab"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -93.23583,
+     44.9745
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Dowling Lab",
+    "lead": "Alexander W. Dowling",
+    "orcid": "0000-0001-9383-7499",
+    "university": "University of Notre Dame",
+    "ror": "00mkhxb43",
+    "city": "Notre Dame",
+    "country": "United States",
+    "country_code": "US",
+    "topics": "optimization; data and AI; energy systems",
+    "website": "https://dowlinglab.nd.edu/",
+    "github": "https://github.com/dowlinglab",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -86.2353,
+     41.7056
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "LENS²E (Laboratory for Energy and Sustainable Systems Engineering)",
+    "lead": "Jay H. Lee",
+    "orcid": "0000-0001-6134-6118",
+    "university": "University of Southern California",
+    "ror": "03taz7m60",
+    "city": "Los Angeles",
+    "country": "United States",
+    "country_code": "US",
+    "topics": "data and AI; sustainability; planning and scheduling",
+    "website": "https://sites.usc.edu/lense/",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.2851,
+     34.0224
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Process and Energy Systems Engineering Group",
+    "lead": "Michael Baldea",
+    "university": "University of Texas at Austin",
+    "ror": "00hj54h04",
+    "city": "Austin",
+    "country": "United States",
+    "country_code": "US",
+    "topics": "optimization; control; energy systems",
+    "website": "https://sites.utexas.edu/baldea/",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.7341,
+     30.2849
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Avraamidou Research Group (Circular Economy Systems Engineering)",
+    "lead": "Styliani Avraamidou",
+    "university": "University of Wisconsin-Madison",
+    "ror": "01y2jtd41",
+    "city": "Madison",
+    "country": "United States",
+    "country_code": "US",
+    "topics": "optimization; sustainability; modelling and simulation",
+    "website": "https://avraamidougroup.che.wisc.edu/",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -89.40976,
+     43.0766
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Paulson Research Group",
+    "lead": "Joel A. Paulson",
+    "orcid": "0000-0002-1518-7985",
+    "university": "University of Wisconsin-Madison",
+    "ror": "01y2jtd41",
+    "city": "Madison",
+    "country": "United States",
+    "country_code": "US",
+    "topics": "data and AI; optimization; control",
+    "website": "https://engineering.wisc.edu/directory/profile/joel-paulson"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -89.41387,
+     43.07833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Scalable Systems Laboratory (Zavala Lab)",
+    "lead": "Victor M. Zavala",
+    "orcid": "0000-0002-5744-7378",
+    "university": "University of Wisconsin-Madison",
+    "ror": "01y2jtd41",
+    "city": "Madison",
+    "country": "United States",
+    "country_code": "US",
+    "topics": "optimization; modelling and simulation; data and AI",
+    "website": "https://zavalab.engr.wisc.edu/",
+    "github": "https://github.com/zavalab",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -89.41387,
+     43.07487
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "group": "Advanced Process and Energy Systems Engineering Group",
+    "lead": "Debangsu Bhattacharyya",
+    "university": "West Virginia University",
+    "ror": "011vxgd24",
+    "city": "Morgantown",
+    "country": "United States",
+    "country_code": "US",
+    "topics": "modelling and simulation; control; energy systems",
+    "website": "https://sites.google.com/a/mix.wvu.edu/pse-deb/home",
+    "last_checked": "2027-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.969,
+     39.648
+    ]
+   }
+  }
+ ]
+}

@@ -10,4 +10,6 @@ Suggest an addition or correction by opening a pull request or an issue.
 - Prefer tools that are documented and usable by others.
 - Say so in the pull request if you are an author of what you are adding.
 
+To add a research group, use the [form](../../issues/new?template=research-group.yml) or add a row to [data/groups.csv](data/groups.csv). `GROUPS.md` and the map are generated from that file, and entries are sorted automatically.
+
 By contributing, you agree to release your contribution under the [CC0 1.0](LICENSE) licence.
