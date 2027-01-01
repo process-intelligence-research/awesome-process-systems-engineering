@@ -13,7 +13,9 @@ ROOT = Path(__file__).resolve().parent.parent
 
 
 def problem(url):
-    request = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (link check)"})
+    # Ask the DOI registry directly: publishers often block automated requests.
+    target = re.sub(r"^https://doi\.org/", "https://doi.org/api/handles/", url)
+    request = urllib.request.Request(target, headers={"User-Agent": "Mozilla/5.0 (link check)"})
     for attempt in range(2):
         try:
             with urllib.request.urlopen(request, timeout=20):
@@ -28,8 +30,8 @@ def problem(url):
 urls = set()
 for name in ("README.md", "GROUPS.md", "DATASETS.md", "AWARDS.md", "SCHOOLS.md"):
     urls.update(re.findall(r"\]\((https?://[^)\s]+)\)", (ROOT / name).read_text(encoding="utf-8")))
-# These links are built from IDs, which the build scripts already validate.
-urls = sorted(u for u in urls if not u.startswith(("https://orcid.org/", "https://ror.org/", "https://doi.org/")))
+# The build scripts already validate ORCID iDs and ROR IDs.
+urls = sorted(u for u in urls if not u.startswith(("https://orcid.org/", "https://ror.org/")))
 with ThreadPoolExecutor(16) as pool:
     dead = [(u, p) for u, p in zip(urls, pool.map(problem, urls)) if p]
 print(f"Checked {len(urls)} links, {len(dead)} may be dead.\n")
